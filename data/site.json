@@ -2,13 +2,13 @@
   "site": {
     "name": "JR Whitney",
     "role": "International Romance Novelist",
-    "tagline": "Heartfelt small-town romance with a side of Southern sass.",
+    "tagline": "Heartfelt romance with a side of Southern sass—from small-town Kentucky to fairy-tale kingdoms.",
     "url": "https://ginn444.github.io/authorwebsite",
     "amazonAuthor": "https://www.amazon.com/stores/JR-Whitney/author/B0F9XHSK78",
     "heroCovers": [
       "where-love-gathers",
       "ashes-and-honey",
-      "she-set-the-trailer-on-fire-after-bible-study"
+      "the-bride-of-the-stone-king"
     ],
     "featured": "hidden-ridge",
     "bio": [
@@ -21,14 +21,27 @@
         "id": "romance",
         "title": "Romance Novels",
         "script": "Fall in love",
-        "intro": "Small towns, slow burns, and second chances—love stories rooted in Kentucky soil."
+        "intro": "Small towns, slow burns, and second chances—with a little suspense and a Regency scandal for good measure."
       },
       {
         "id": "southern",
         "title": "Southern-Fried Romance & Comedy",
         "script": "Bless your heart",
-        "intro": "Trailer park soap operas, church-potluck scandals, and second chances served with sweet tea and side-eye—including The Love and Lies at Lot Nine series.",
-        "dark": true
+        "dark": true,
+        "intro": "Trailer park soap operas, church-potluck scandals, and second chances served with sweet tea and side-eye—including The Love and Lies at Lot Nine series."
+      },
+      {
+        "id": "fantasy",
+        "title": "Fairy-Tale & Fantasy Romance",
+        "script": "Once upon a time",
+        "intro": "Fairy-tale romance from The Kingdoms of His Creation and fated-mates sci-fi romance from The Nexival Chronicles."
+      },
+      {
+        "id": "historical",
+        "title": "Historical Fiction & Family Sagas",
+        "script": "Through the ages",
+        "dark": true,
+        "intro": "Elizabethan romance from The Whitney Family Saga: The Cheshire Whitneys, and Kentucky family novels from The Whitney Line."
       },
       {
         "id": "fiction",
@@ -52,23 +65,75 @@
     "genres": [
       "Small-Town Romance",
       "Southern Comedy",
+      "Fairy-Tale & Fantasy Romance",
+      "Historical Romance",
       "Romantic Suspense",
-      "Fantasy Romance",
-      "Historical Fiction",
       "Memoir & Faith"
     ],
     "upcomingGroups": [
       {
+        "id": "kingdoms",
+        "title": "The Kingdoms of His Creation",
+        "script": "Once upon a time",
+        "intro": "Clean, closed-door fairy-tale romances. Five more kingdoms are on the way.",
+        "outNow": {
+          "book": "the-bride-of-the-stone-king",
+          "label": "Book One, The Bride of the Stone King, is out now"
+        }
+      },
+      {
+        "id": "dawn-march",
+        "title": "Brides of the Dawn March",
+        "script": "Love is always a choice",
+        "intro": "Beyond the familiar world, hidden doorways lead to the Dawn March—a wondrous realm of ancient fae courts, luminous forests, extraordinary creatures, and kingdoms shaped by the rhythms of creation."
+      },
+      {
+        "id": "nexival",
+        "title": "The Nexival Chronicles",
+        "script": "Fated mates",
+        "intro": "One broken species. Four ancient orders. Every fated bond is a breach in the Veil. Ten standalone romances, each with its own couple and its own happy ending.",
+        "outNow": {
+          "book": "the-half-blood-queen",
+          "label": "Books One and Two are out now"
+        }
+      },
+      {
+        "id": "whitney-saga",
+        "title": "The Whitney Family Saga",
+        "script": "One family, one generation at a time",
+        "intro": "Twelve clean historical romances, each following one generation of the Whitney line from Tudor England to Kentucky.",
+        "outNow": {
+          "book": "a-choice-of-emblems",
+          "label": "The three Cheshire Whitneys books are out now"
+        }
+      },
+      {
+        "id": "ancient-roads",
+        "title": "The Whitney Family Saga: The Ancient Roads",
+        "script": "The oldest roads",
+        "intro": "Fifteen prequels that follow the Whitney line back to its oldest roads, from about 3000 BCE to 1497."
+      },
+      {
+        "id": "lost-letters",
+        "title": "The Lost Letters",
+        "script": "Signed, sealed, undelivered",
+        "intro": "A twenty-book small-town Kentucky series in which each book pairs a present-day couple with a love story from an undelivered letter."
+      },
+      {
+        "id": "trammel-creek",
+        "title": "Trammel Creek",
+        "script": "Faith, family & love",
+        "intro": "Clean, faith-filled Amish and Plain romances from Allen County, Kentucky."
+      },
+      {
         "id": "lot-nine",
         "title": "The Love and Lies at Lot Nine",
         "script": "Bless your heart",
-        "intro": "A trailer park soap opera series."
-      },
-      {
-        "id": "standalone",
-        "title": "Standalone Novels",
-        "script": "Something different",
-        "intro": ""
+        "intro": "A trailer park soap opera series.",
+        "outNow": {
+          "book": "she-set-the-trailer-on-fire-after-bible-study",
+          "label": "The first two books are out now"
+        }
       }
     ]
   },
@@ -155,7 +220,7 @@
       "collection": "romance",
       "published": "May 25, 2025",
       "pages": 356,
-      "asin": "B0F9VP6D7G",
+      "asin": "B0F9VXV6ZN",
       "teaser": "Two feuding families, one county fair, and a love that proves the past doesn’t have to decide the future.",
       "tags": [
         "Small-Town Romance",
@@ -187,6 +252,55 @@
         "On a routine tour through a rarely used passage, she spots something that doesn’t belong in stone, a piece of surveillance equipment. Before she can examine it, a blast tears through the tunnel and the ceiling comes down. This isn’t a natural collapse. Someone set a charge…and meant to bury the truth with her. Savannah claws her way to the surface and straight into Graham Lancaster, former best friend, now a sheriff’s deputy and heir to the town’s most powerful family. He’s the last person she wants help from and the only one who believes the fear she can’t hide.",
         "Refusing to run, Savannah cracks open her father’s old files, cryptic notes, clipped articles, half-finished reports about land fraud, missing people, and rumors of secret tunnels beneath town. The dots connect to one name: Graham’s estranged brother, a ruthless developer whose projects touch every permit, donation, and closed-door meeting in the county. Graham moves Savannah into protective custody. Safety lasts hours. A sniper’s shot shatters his window; a “safe” hunting cabin turns into a midnight ambush; they flee through the backwoods, wading a freezing creek while dogs and men with night vision sweep the trees. Injured, exhausted, and out of options, they realize the cave system that once hid Savannah may be their only way to survive.",
         "Hidden Ridge is a high-stakes romantic suspense set in America’s longest cave system, where every echo could be a footstep and every shadow a threat. Expect a precision blast that starts it all, a second-chance love pushed to its breaking point, and a conspiracy rooted so deep it thinks it can’t be unearthed. Savannah Cole intends to prove otherwise."
+      ]
+    },
+    {
+      "slug": "the-tuscany-codex",
+      "title": "The Tuscany Codex",
+      "kicker": "Love, Faith, and Forbidden Bloodlines",
+      "collection": "romance",
+      "asin": "B0HCDZ8D2V",
+      "teaser": "A contemporary Christian romantic suspense novel that blends archaeological adventure, genetic conspiracy, and slow-burn romance.",
+      "tags": [
+        "Christian Romantic Suspense",
+        "Archaeological Adventure",
+        "Slow-Burn Romance"
+      ],
+      "blurb": [
+        "Biblical archaeologist Dr. Sarah Plantagenet thinks she’s found the discovery of a lifetime—a bronze Etruscan tablet in the hills of Tuscany bearing both Etruscan and Hebrew inscriptions, marked with symbols tied to her own family line. By nightfall, the dig is under attack, armed intruders are speaking German in the dark, and Sarah is running for her life through ancient tunnels with a secret someone is willing to kill for.",
+        "FBI Agent Marcus Davidson is sent to investigate what looks like routine art theft. Instead, he’s drawn into a deadly international conspiracy—and an unexpected connection. Marcus carries genetic markers linked to the Levitical priesthood; Sarah descends from medieval Hebrew communities woven into European nobility. Their bloodlines are the key to decoding a centuries-old preservation network…and the reason they’re being hunted.",
+        "From Tuscan monasteries to underground vaults beneath Rome, Sarah and Marcus uncover a hidden order—the Custodia Silentii—determined to erase every trace of Hebrew heritage from Europe’s noble houses. With the discovery of the Libro de Nombres (“Book of Names”) and a concealed database, they expose a chilling modern weapon: global fertility “clinics” quietly rewriting mitochondrial and Y-chromosome lines under the guise of preventive medicine. What centuries of open persecution could not destroy, deceptive science is finishing in secret.",
+        "As assassins close in and academic allies fall, Sarah and Marcus must decide whether they truly believe in divine providence—because every step forward seems orchestrated by a hand greater than their own. Their growing love is both their greatest vulnerability and their strongest weapon, binding them together as they race to bring the truth before the world’s highest courts and the United Nations.",
+        "The Tuscany Codex is a contemporary Christian romantic suspense novel that blends archaeological adventure, genetic conspiracy, and slow-burn romance. For readers who enjoy clean but intense thrillers, rich historical threads, and stories where faith, love, and courage stand against the darkest forms of evil, this is a journey into the heart of what it means to preserve both heritage…and hope."
+      ]
+    },
+    {
+      "slug": "to-save-a-scandalous-soldier",
+      "title": "To Save a Scandalous Soldier",
+      "kicker": "A Regency Romance",
+      "collection": "romance",
+      "asin": "B0H2HMGQ41",
+      "byline": "Gwendolen Goodhart",
+      "bylineNote": "Written as Gwendolen Goodhart",
+      "published": "2026",
+      "teaser": "She fled a monster. She found a man worth fighting for.",
+      "tags": [
+        "Regency Romance",
+        "Enemies to Lovers",
+        "Historical Intrigue"
+      ],
+      "blurb": [
+        "England, 1815. Lady Eleanor Wetherby has just done the unthinkable—walked out of her own engagement party in full view of London society. Her fiancé, the Duke of Trestain, is wealthy, powerful, and utterly repulsive. Her father considers the match settled. Society will call her ruined.",
+        "Eleanor doesn’t care. She’d rather face scandal than spend a lifetime in a gilded cage.",
+        "But the storm-swept road to freedom holds a surprise she never expected: a man, unconscious and bleeding, left for dead in the mud. A man with dark hair, storm-grey eyes, and a name that makes her blood run cold.",
+        "Captain James Harland. War hero turned England’s most notorious traitor. Framed for the deaths of two hundred soldiers at Waterloo, stripped of his commission, hunted by the very government he served. He has nothing—no name, no fortune, no future. Only the truth about a conspiracy that reaches into the highest corridors of power, and a knife wound that will kill him if no one intervenes.",
+        "Eleanor intervenes.",
+        "What begins as an act of compassion becomes something far more dangerous. As Eleanor tends James’s wounds in the seclusion of her family’s country estate, the attraction between them grows from a spark into a blaze that neither can control. His sardonic wit disarms her. Her fierce independence undoes him. Every stolen glance, every accidental touch, every night spent closer than propriety allows draws them deeper into a passion that could destroy them both.",
+        "Because the man who framed James is no ordinary enemy. Lord Deverick, Secretary of War, holds secrets about Eleanor’s own family—secrets involving ancient bloodlines, arranged marriages, and a hidden network of power that has been controlling England’s most prominent families for generations. Eleanor’s engagement to Trestain wasn’t just a political alliance. It was part of a design she was never meant to discover.",
+        "Now Eleanor faces an impossible choice: protect the man she loves, or protect the family she was born into. Because in Deverick’s world, defiance is punished, and the price of loving James Harland may be higher than either of them can pay.",
+        "But Eleanor Wetherby has never been one to do what she’s told.",
+        "To Save a Scandalous Soldier is a sweeping Regency romance where danger and desire collide on every page. With a headstrong heroine who refuses to be a pawn, a haunted hero fighting for redemption, and a conspiracy that threatens to consume them both, this is a story about the courage it takes to choose love when the world demands obedience.",
+        "For readers who love: enemies-to-lovers tension, slow-burn passion, heroines with agency, wounded heroes, historical intrigue, and the kind of kisses that change everything."
       ]
     },
     {
@@ -274,18 +388,209 @@
       ]
     },
     {
-      "slug": "she-got-pregnant-at-the-executive-inn",
-      "title": "She Got Pregnant at the Executive Inn",
-      "kicker": "…Ain’t Sure by Who",
-      "collection": "southern",
-      "series": "The Love and Lies at Lot Nine",
-      "status": "coming-soon",
-      "teaser": "The next scandal from Lot Nine is on its way.",
+      "slug": "the-bride-of-the-stone-king",
+      "title": "The Bride of the Stone King",
+      "kicker": "A Fairy Tale Set in Stone",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 1,
+      "asin": "B0HVW3TMCR",
+      "published": "2026",
+      "teaser": "She laughed at his funeral. Now the Stone King’s heart beats only for her.",
       "tags": [
-        "Southern Comedy"
+        "Clean Fantasy Romance",
+        "Marriage of Convenience",
+        "Grumpy Sunshine"
       ],
-      "blurb": [],
-      "group": "lot-nine"
+      "blurb": [
+        "Alma Fairweather is good for a season. She takes a new town every winter, makes everyone like her by the end of the first day, and is gone before the thaw with everything she owns in one duffel. Nobody has ever asked her to stay.",
+        "Then she ducks out of the sleet through an iron door in an old quarry and lands at the knees of a king made of granite. Corund, the Stone King of Greystair, is being measured for his tomb. His heart, which should beat once a day at dawn, has stopped, and he looks down at her and says she’s early for the funeral.",
+        "She laughs. His heart beats. The whole mountain feels it.",
+        "Under the Givers’ Law that makes her his wife until his heart can beat on its own at the first dawn of spring. That same dawn is the only time the door home will open. Meanwhile the court wants her laughing at his elbow on a schedule, his pet grumbleback keeps stealing pebbles from his pocket and leaving them on her windowsill, and the gold in his veins, which hasn’t shown for anyone in a hundred years, lights up every time she walks into a room.",
+        "The morning she saves him is the morning she’s free to leave, and she has never once stayed."
+      ]
+    },
+    {
+      "slug": "the-half-blood-queen",
+      "title": "The Half-Blood Queen",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 1,
+      "asin": "B0HQ1KH9PJ",
+      "published": "2026",
+      "teaser": "One broken species. Four ancient orders. Every fated bond is a breach in the Veil.",
+      "tags": [
+        "Fated mates",
+        "Hidden heiress",
+        "Found family",
+        "Sci-Fi Romance"
+      ],
+      "blurb": [
+        "## About The Nexival Chronicles",
+        "Long ago, an ancient species was split in two. Its human soul was scattered across Earth, and what remained became the four orders of Nexival: the Architects, who code the fabric of reality; the Guardians, who fight in its canyons; the Watchers, who keep its memory; the Messengers, who alone may cross the Veil to the protected human world.",
+        "Now the beings of Nexival live logical, orderly lives. They hold jobs, answer to councils and file reports. Then the Glitch begins: a scent, a sound, a clock stuck at 11:11 that will not stop until an Alpha finds the one woman his soul was split from.",
+        "She might be a servant who doesn’t know she’s half-blood, or a baker who walks through the wrong archway. She might be an engineer who sees too much, or a thief who touches the one relic she shouldn’t. Every one of them has a choice to make, and every bond costs something: on his home world even the most powerful Alpha can bleed.",
+        "Across ten standalone romances, each with its own couple and its own happy ending, a larger truth comes into view. The humans were never pets or assignments. They are the missing half. The rules that keep the two worlds apart may be the oldest wrong of all.",
+        "For readers who love fated mates, protective alphas, slow burns, found family and worlds worth falling into."
+      ]
+    },
+    {
+      "slug": "the-hearth-keeper",
+      "title": "The Hearth-Keeper",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 2,
+      "asin": "B0HQ3JGT58",
+      "published": "2026",
+      "teaser": "One broken species. Four ancient orders. Every fated bond is a breach in the Veil.",
+      "tags": [
+        "Fated mates",
+        "Beauty and the Beast",
+        "Grumpy/sunshine",
+        "Sci-Fi Romance"
+      ],
+      "blurb": [
+        "## About The Nexival Chronicles",
+        "Long ago, an ancient species was split in two. Its human soul was scattered across Earth, and what remained became the four orders of Nexival: the Architects, who code the fabric of reality; the Guardians, who fight in its canyons; the Watchers, who keep its memory; the Messengers, who alone may cross the Veil to the protected human world.",
+        "Now the beings of Nexival live logical, orderly lives. They hold jobs, answer to councils and file reports. Then the Glitch begins: a scent, a sound, a clock stuck at 11:11 that will not stop until an Alpha finds the one woman his soul was split from.",
+        "She might be a servant who doesn’t know she’s half-blood, or a baker who walks through the wrong archway. She might be an engineer who sees too much, or a thief who touches the one relic she shouldn’t. Every one of them has a choice to make, and every bond costs something: on his home world even the most powerful Alpha can bleed.",
+        "Across ten standalone romances, each with its own couple and its own happy ending, a larger truth comes into view. The humans were never pets or assignments. They are the missing half. The rules that keep the two worlds apart may be the oldest wrong of all.",
+        "For readers who love fated mates, protective alphas, slow burns, found family and worlds worth falling into."
+      ]
+    },
+    {
+      "slug": "a-choice-of-emblems",
+      "title": "A Choice of Emblems",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Cheshire Whitneys",
+      "seriesNumber": 1,
+      "asin": "B0HVQTWWNZ",
+      "published": "2026",
+      "teaser": "She measured the heavens. He searched for meaning in the world below. Neither expected to find what they were looking for in each other.",
+      "tags": [
+        "Historical Romance",
+        "Elizabethan England",
+        "Closed-Door Romance"
+      ],
+      "blurb": [
+        "England and the Netherlands, 1585.",
+        "When Clara van Damme escapes war-torn Antwerp, she carries something more precious than gold: a lifetime of astronomical observations, painstakingly gathered by her father and herself. Determined to prove that comets travel beyond the moon, Clara crosses the North Sea seeking the assistance of England’s learned mathematicians. Instead, she finds suspicion, prejudice, and a world unwilling to acknowledge that a woman might understand the heavens better than its most celebrated scholars.",
+        "Then she meets Geffrey Whitney. A Cheshire gentleman, scholar, and poet in the service of the powerful Earl of Leicester, Geffrey has spent years gathering the wisdom of the ages into an illustrated collection of emblems. Yet for all his learning, he has never quite discovered how to live a life that belongs to himself.",
+        "Clara finds him frustratingly kind, unexpectedly funny, and altogether too interested in her work. Geffrey finds her magnificent.",
+        "When an ambitious suitor threatens to steal Clara’s astronomical discoveries and publish them under his own name, she must return to the Netherlands to defend her father’s legacy and claim her rightful place in the world of learning. Geffrey, meanwhile, follows his patron into a country divided by war, where the publication of his life’s work may come at a greater cost than he imagined.",
+        "Amid the bustling printing houses of Leiden, the candlelit chambers of Elizabethan England, and the vast night skies above the North Sea, two fiercely intelligent people discover a tenderness neither knows quite how to measure.",
+        "But in an age when marriage could cost a woman her independence, can a man offer his heart without asking her to surrender her future? And can a promise endure when the world has no place to record it?",
+        "Inspired by the life and writings of the real Elizabethan poet Geffrey Whitney, A Choice of Emblems is a richly researched historical romance about intellectual courage, faithfulness, sacrifice, and a love that refuses to be measured by worldly expectations. Blending literary history, Renaissance astronomy, family heritage, gentle humor, and deeply emotional closed-door romance, JR Whitney imagines the extraordinary possibilities hidden within the silences of the historical record.",
+        "For everyone who believes that the greatest promises are not always the ones written down."
+      ]
+    },
+    {
+      "slug": "a-sweet-nosgay",
+      "title": "A Sweet Nosgay",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Cheshire Whitneys",
+      "seriesNumber": 2,
+      "asin": "B0HVR9Z1DD",
+      "published": "2026",
+      "teaser": "She made a name for herself with a pen. He wanted nothing more than to give her a place where she could keep writing.",
+      "tags": [
+        "Historical Romance",
+        "Elizabethan England",
+        "Closed-Door Romance"
+      ],
+      "blurb": [
+        "Elizabethan England, 1573.",
+        "In an age when a woman’s reputation could determine her very survival, Isabella Whitney has done something extraordinary: she has become a published poet. But London is an unforgiving mistress. Betrayed by the man who once promised to marry her, without employment, desperately ill, and nearly penniless, Isabella refuses to surrender the one thing she has fought so hard to possess—her own voice.",
+        "With ink-stained fingers and an unyielding spirit, she sets about writing a new book, A Sweet Nosgay, gathering the wisdom of ancient philosophers into a collection of verse that might finally allow her to earn her living by her pen.",
+        "Then Richard Eldershae comes knocking. A country physician from her native Cheshire, Richard is everything the fashionable gentlemen of London are not. Plainspoken, quietly stubborn, and governed by a conscience that no authority can purchase, he brings Isabella medicine, food, and a little bundle of flowers he insists is strictly medicinal. He also brings an invitation to return home.",
+        "Isabella has no intention of being fetched like a wayward daughter. Richard has no intention of asking her to become anything less than the woman she already is. Yet between their spirited disagreements, unexpected laughter, and quiet moments of tenderness, something begins to grow that neither can easily put into words.",
+        "When old promises return to threaten Isabella’s future and Richard’s convictions place his own livelihood at risk, they must discover whether love can flourish without demanding the surrender of either one’s calling. For a woman determined to live by her words and a man determined to live by his conscience, the greatest act of courage may be learning to stand together.",
+        "Inspired by the real life of Isabella Whitney, a pioneering English poet, A Sweet Nosgay brings the bustling streets of Elizabethan London and the green countryside of Cheshire vividly to life. Rich with historical detail, family devotion, gentle humor, religious conscience, and heartfelt romance, this is a story of second chances, steadfast love, and a remarkable woman who dared to write her own future.",
+        "For readers who cherish historically grounded, closed-door romance and stories of extraordinary women whose voices deserve to be remembered."
+      ]
+    },
+    {
+      "slug": "the-attorneys-bride",
+      "title": "The Attorney’s Bride",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Cheshire Whitneys",
+      "seriesNumber": 3,
+      "asin": "B0HVY2V3ZP",
+      "published": "2026",
+      "teaser": "He came to count her father’s possessions. He stayed to give her a thousand reasons to smile again.",
+      "tags": [
+        "Historical Romance",
+        "Elizabethan England",
+        "Closed-Door Romance"
+      ],
+      "blurb": [
+        "Elizabethan London, 1585.",
+        "At twenty-one, Mawdlin Stacey knows the value of every spool of silk, every length of ribbon, and every little brass fitting in her father’s pointmaking shop. But since his death, she has forgotten what it feels like to laugh. With a ten-year-old brother to raise, a business to preserve, and an uncle determined to arrange a more respectable future for her, Mawdlin has little time for romance.",
+        "Then Brooke Whitney walks into her shop and hits his head on the sign. A thirty-four-year-old Cheshire attorney from a remarkable family of poets, Brooke is intelligent, honorable, unexpectedly funny, and quite possibly the worst poet in England.",
+        "He has come to help inventory her father’s estate. He finds himself counting rather slowly. Between shared jokes over the shop counter, suspiciously frequent purchases of silk laces, sunrise meetings beside the windmills, and a rather memorable kiss beneath Bishopsgate, Mawdlin discovers that happiness can return even while the heart is still grieving.",
+        "But with her uncle planning to lease away the family shop and send her brother into an apprenticeship, the life she has always known is slipping through her fingers. Brooke wants to offer her a future. Not one that requires her to abandon her father’s legacy, but one they can build together.",
+        "A home filled with laughter. A place for her brother. A marriage in which affection is never demanded, kindness is never wasted, and even the smallest promises matter.",
+        "Yet beneath Brooke’s easy humor lies a painful memory he has never quite learned to share. As their lives become intertwined, Mawdlin discovers that the man who helped her find joy again may need a little healing of his own. Against the richly detailed backdrop of Elizabethan London and the green countryside of Cheshire, two ordinary people begin building an extraordinary life from a thousand little things.",
+        "Inspired by the real marriage of Brooke Whitney and Mawdlin Stacey, recorded in London on July 11, 1585, The Attorney’s Bride is a tender historical romance celebrating faith, family, grief, healing, and the enduring beauty of married love.",
+        "Filled with witty banter, heartfelt courtship, unforgettable family members, authentic historical detail, and closed-door romance, this novel is perfect for readers who believe that the greatest love stories do not end at the wedding. They begin there."
+      ]
+    },
+    {
+      "slug": "the-fields-of-hopewell",
+      "title": "The Fields of Hopewell",
+      "kicker": "The Life of George Herschel Whitney and Mattie Pearl Shipley",
+      "collection": "historical",
+      "series": "The Whitney Line",
+      "asin": "B0HTP1HF3X",
+      "published": "2026",
+      "teaser": "A historical novel of faith and family in Allen County, Kentucky, inspired by the lives of George Herschel Whitney and Mattie Pearl Shipley.",
+      "tags": [
+        "Historical Fiction",
+        "Kentucky Family Saga",
+        "Faith"
+      ],
+      "blurb": [
+        "The Fields of Hopewell follows the life of George Herschel Whitney, a farmer in Allen County, Kentucky. Born near the end of the nineteenth century, George grows up working horses on his father’s farm. By the time he has grandchildren of his own, he has lived through two world wars and the Great Depression on land he’s known since boyhood.",
+        "George sees those years the way a farmer would. In a dry summer, he’s up before daylight with a team and empty barrels, hauling water from the river. When war comes, he stands at the gate and watches his boys walk down the lane to register. And when he thinks back on his life with Mattie Shipley, he can still picture the girl walking away from him at the circus and remember the afternoon he went home for his mother’s ring.",
+        "Told through George’s eyes, this Kentucky family saga follows a man across the seasons of his life, from the barn where he helps deliver a black filly to the porch where he and Mattie sit together and look out over the fields of Hopewell."
+      ]
+    },
+    {
+      "slug": "honest-and-faithful-service",
+      "title": "Honest and Faithful Service",
+      "kicker": "A Novel of Loren Edward Whitney, Rifleman 745, 104th Infantry, 26th Division",
+      "collection": "historical",
+      "series": "The Whitney Line",
+      "asin": "B0HVYK7X53",
+      "published": "2026",
+      "teaser": "A novel of a quiet soldier, the war he carried home, and the honest and faithful service of a whole life.",
+      "tags": [
+        "Historical Fiction",
+        "World War II",
+        "Kentucky"
+      ],
+      "blurb": [
+        "A farm boy from Allen County, Kentucky, becomes a sharpshooter with the 26th Infantry Division, is lost and nameless after a bridge blows in the Battle of the Bulge, and comes home to find the life he fought for gone. A novel of a quiet soldier, the war he carried home, and the honest and faithful service of a whole life."
+      ]
+    },
+    {
+      "slug": "honest-and-faithful-service-comic-edition",
+      "title": "Honest and Faithful Service: Comic Edition",
+      "kicker": "A Novel of Loren Edward Whitney, Rifleman 745, 104th Infantry, 26th Division",
+      "collection": "historical",
+      "series": "The Whitney Line",
+      "asin": "B0HT3L41QP",
+      "published": "2026",
+      "teaser": "A novel of a quiet soldier, the war he carried home, and the honest and faithful service of a whole life.",
+      "tags": [
+        "Comic Edition",
+        "World War II",
+        "Kentucky"
+      ],
+      "formats": "Comic edition",
+      "blurb": [
+        "A farm boy from Allen County, Kentucky, becomes a sharpshooter with the 26th Infantry Division, is lost and nameless after a bridge blows in the Battle of the Bulge, and comes home to find the life he fought for gone. A novel of a quiet soldier, the war he carried home, and the honest and faithful service of a whole life."
+      ]
     },
     {
       "slug": "hackathon-tales",
@@ -309,10 +614,8 @@
     {
       "slug": "the-weight-of-saving-lives",
       "title": "The Weight of Saving Lives",
-      "kicker": "A Medical Drama",
+      "kicker": "A Fictional Tale of One Paramedic’s Journey",
       "collection": "fiction",
-      "status": "coming-soon",
-      "cover": null,
       "teaser": "A faith-tinged medical drama about the unseen cost of being the one who shows up.",
       "tags": [
         "Medical Drama",
@@ -326,7 +629,7 @@
         "As Will battles trauma, guilt, and a deep spiritual silence, it will take a rookie partner, a dying child, and the risk of losing Lena entirely for him to face what he's become—and who he still might be.",
         "Perfect for fans of Nicholas Sparks, Kristin Hannah, and Charles Martin, this debut novel speaks to anyone who has ever carried more than they could say out loud—and dared to hope that healing was still possible."
       ],
-      "group": "standalone"
+      "asin": "B0FKBZPQZJ"
     },
     {
       "slug": "talking-to-the-tumor",
@@ -361,6 +664,61 @@
       ],
       "blurb": [
         "Part memoir and part devotional, Mosaic Memoir is written for women recovering from emotionally difficult relationships—an honest, faith-filled companion for picking up the broken pieces and making something beautiful out of them."
+      ]
+    },
+    {
+      "slug": "lifelong-learner",
+      "title": "Lifelong Learner",
+      "kicker": "A Memoir of Dr. Jennifer Whitney",
+      "collection": "memoir",
+      "asin": "B0HCH5GWM2",
+      "teaser": "An evocative journey through the heart of Kentucky, tracing a life built on the foundations of bluegrass and limestone.",
+      "tags": [
+        "Memoir",
+        "Kentucky",
+        "Faith"
+      ],
+      "blurb": [
+        "This memoir is an evocative journey through the heart of Kentucky, tracing a life built on the foundations of bluegrass and limestone. From the moment of her unique birth the author explores a heritage woven from two distinct worlds: the land-loving, resilient farmers of southern Kentucky and the fierce, mountain-praying stock of the east.",
+        "Lifelong Learner is more than just a personal history; it is an exploration of the architecture of a life. The narrative follows the author through:",
+        "- A Legacy of Faith and Chivalry: Growing up in a home where faith was the very air we breathed and a father served as a knight protecting his family’s purity and innocence.",
+        "- The Underground Church: Discovering a spiritual foundation in a humble, secret sanctuary built into a hillside, where the echoes of gospel music and starlight wishes shaped a young heart.",
+        "- Overcoming the Odds: The transformation from a struggling student left behind in the classroom to a state-level educator and, eventually, an Engineer.",
+        "- The Alchemy of Motherhood: Raising four sons through nearly two decades of challenges, triumphs, and the deep, protective love that defines a matriarch.",
+        "With reflections on the power of a name, the resilience of the human spirit, and a direct line of prayer, Whitney offers a legacy of love and faith to her descendants and readers alike. This is a story of a woman who chose to keep her eyes on the Lord and her happiness in place, proving that while life rarely follows a blueprint, the Master Architect has a plan for every piece of the experience."
+      ]
+    },
+    {
+      "slug": "thackers-passing",
+      "title": "Thacker’s Passing",
+      "kicker": "A Story of Faith, Family, and Finding the Way Home",
+      "collection": "memoir",
+      "asin": "B0HTCCQ86V",
+      "published": "2026",
+      "byline": "Dr. Jennifer Whitney Emberton, with the writings of Frances Wood",
+      "teaser": "A forgotten family graveyard. A lonely old man who said he hated people. And a God who never stopped calling them home.",
+      "tags": [
+        "Christian Memoir",
+        "Kentucky History",
+        "Family History"
+      ],
+      "blurb": [
+        "In the summer of 2022, after a hard season, Jennifer Whitney Emberton moved into a little blue house off Ayers Lane in Halfway, Kentucky. She had poured herself into helping people, and people had let her down, one after another. So she pulled away from everyone and went looking for somewhere quiet.",
+        "What she found was a graveyard.",
+        "Behind Mount Union church lie about twenty old field rocks, with no names and no dates. They belong to the Thackers. As she cleared the leaves from those stones and searched the old court books, the land began to tell its story.",
+        "In 1826, the Allen County court marked a spot on the Epperson mill road with a single word: “Thacker’s.” People here still call that stretch Thacker’s Passing. It belonged to Edward Thacker, a Virginia man of Fluvanna County. His brothers marched with the Virginia militia in the Revolution, guarding Burgoyne’s captured army and pressing on toward Yorktown. Edward carried his family over the mountains and planted it on Trammel Creek, and his son later helped give the land for the church.",
+        "Then her cousin Holly handed her a stack of old pages.",
+        "They were written by Frances Wood, the pastor’s wife at the Living Word church on the Scottsville square, the same woman who once bought a little girl named Jennifer her first pair of glasses. Frances had set down the story of Orland Thacker, Edward’s great-grandson. The night they met, he told her:",
+        "“I have been robbed three times, my brother starved to death, I froze my feet taking care of Mother, I don’t eat regular foods, and I hate people.”",
+        "Frances kept going back anyway. Today, Orland’s stone at Mount Union carries a line most stones never do:",
+        "## SAVED NOV 28 1979",
+        "Frances never finished her story. More than forty years later, her pages found their way home.",
+        "Thacker’s Passing braids three true stories into one:",
+        "- Part One follows a weary woman who tends the graves of people she thought were strangers, only to find they are her own kin, and to find herself drawn closer to the Lord.",
+        "- Part Two is Frances Wood’s own memoir, “Mr. Thacker’s Story — Gone Home,” printed the way she wrote it.",
+        "- Part Three traces Edward Thacker through survey books, tax lists, court orders, census pages and Revolutionary War pension files, from Virginia to the Kentucky frontier.",
+        "Every fact comes from the records or from the people who lived it. Where the records fall silent, the book says so.",
+        "For anyone who has ever felt worn out by people, wondered about the ones who came before them, or prayed for someone who seemed too far gone, Thacker’s Passing is a reminder that prayers don’t expire, and that the long road home is never too long for God."
       ]
     },
     {
@@ -412,6 +770,869 @@
         "This is not a work of speculation, but a documentation of what emerged from systematic research using available evidence and modern genetic analysis. It offers researchers and history enthusiasts a template for conducting similar investigations into their own family histories.",
         "Perfect for readers interested in genealogical research, ancient history, genetic genealogy, Jewish migration paths through the YDNA lens, and interdisciplinary historical methodology."
       ]
+    },
+    {
+      "slug": "the-selkies-promise",
+      "title": "The Selkie’s Promise",
+      "kicker": "A Fairy Tale Told Back to Front",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 2,
+      "teaser": "She put on his sealskin by accident. Now the selkie lord owes her forever.",
+      "tags": [
+        "Clean fantasy romance",
+        "Selkie romance",
+        "Fairy tale retelling"
+      ],
+      "blurb": [
+        "Clary Weller has spent twenty-nine years being the easy one: the sister who never needs anything, the friend who always says “whatever you want.” Then she walks out of a sea fog onto a storm-lashed island, pulls on a silver-grey coat she finds folded on a rock, and helps a huge, silent stranger haul a drowning boy out of the surf.",
+        "The coat is his skin. The stranger is Iver, Holm-lord of the Grey Holm, and by the oldest law of the Skerries he owes her one promise, kept all his life. Until she names it, he can’t go farther than a shout from her, so the lord of the selkies moves into her borrowed cottage, glowering, with a one-eyed cat who hates him on sight.",
+        "The hungry village wants her to name the herring. His herd wants something small so he can come home. Iver, who knows exactly what it costs to be kept, wants her to be careful. And the sealskin on her back, which should be cold as stone, has been warm since the first minute he looked at her. The whole island knows what that means. Clary is the last to find out.",
+        "When the Ebb moon rises, she has to choose. And the only thing Clary wants is the one thing no law can give her: for him to stay because he wants to."
+      ],
+      "status": "coming-soon",
+      "group": "kingdoms"
+    },
+    {
+      "slug": "the-keeper-of-the-last-lantern",
+      "title": "The Keeper of the Last Lantern",
+      "kicker": "A Fairy Tale That Burns Brighter the More It Gives",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 3,
+      "teaser": "The last bright keeper hasn’t slept in a year. Then she washes up, and he blazes.",
+      "tags": [
+        "Clean fantasy romance",
+        "Fairy tale retelling (Rapunzel)",
+        "Lighthouse keeper romance"
+      ],
+      "blurb": [
+        "Dovie Achterberg is the one you call at two in the morning when you’re in a ditch. She always turns up, and nobody has ever turned up for her. Then a winch cable snaps on a foggy night, the boat she’s standing in slides out to sea, and the fog sets her down on black rocks under a lighthouse at the bottom of the world.",
+        "In Wickhaven the sun doesn’t clear the cliffs all winter, and the lanternfolk shine from under their skin, or used to. Most of them have gone dim. Tiernan, Keeper of the Last Lantern, is the last one still bright, and he hasn’t slept since last winter’s end in case sleep puts him out. He’s curt, he’s feared from one end of the harbor to the other, and the moment he sees Dovie his light flares so high the whole town notices.",
+        "The harbor council needs his beam to last until Sunreturn, so they lodge Dovie in his tower and don’t ask what she thinks about it. She fills the place with bad singing and good stew, and his moth moves into her pocket. He gets brighter every night, and he’s sure it’s because he’s taking it from her.",
+        "The council’s vote on the Last Lantern comes at Sunreturn, and so does Dovie’s freedom. By then the most private man in Wickhaven has to decide whether to keep holding his light in, or give it away and risk going out."
+      ],
+      "status": "coming-soon",
+      "group": "kingdoms"
+    },
+    {
+      "slug": "the-gentle-giants-bride",
+      "title": "The Gentle Giant’s Bride",
+      "kicker": "A Fairy Tale Made to Measure",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 4,
+      "teaser": "She signed his marriage notice as a joke. He’s twelve feet tall, and he hums.",
+      "tags": [
+        "Clean fantasy romance",
+        "Gentle giant",
+        "Beauty and the Beast retelling"
+      ],
+      "blurb": [
+        "Fenella Tapp has always been the one people make do with until the real thing comes along. So when she steps out of a school coat cupboard onto an old road and finds a notice the size of a bedsheet, WANTED, A WIFE, she signs it, adds a smiley face, and assumes it’s a joke.",
+        "It isn’t. The Road keeps every Asking, and it carries her up into the Tallow Downs to Thurlow of Highfold, the last giant on the Downs. He’s twelve feet tall and cold to everyone in town, and he asked for a bride from the giant families over the hills. What he got doesn’t reach his doorknob.",
+        "They’re betrothed until shearing, and the only door home opens at sunrise on Midsummer Day. Thurlow sleeps in the barn and builds her a step, a cup and a ladder, all exactly her size, and swears the step was already there. Giants hum when they’re happy, and every window in Tallowcross knows he’s happy.",
+        "But the wool-reeve wants Highfold’s land, and a small betrothed wife doesn’t count as a giant household. A proper giantess is waiting over the hills. Thurlow is sure his hands will break anything small, and Fenella is sure she’s only keeping the place warm.",
+        "If he won’t ask her to stay, and she won’t ask to be chosen, Midsummer will take her home."
+      ],
+      "status": "coming-soon",
+      "group": "kingdoms"
+    },
+    {
+      "slug": "the-stag-princes-garden",
+      "title": "The Stag Prince’s Garden",
+      "kicker": "A Fairy Tale That Grows Slowly",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 5,
+      "teaser": "Locked in a dying garden, she makes it grow. So do the prince’s antlers.",
+      "tags": [
+        "Clean fantasy romance",
+        "Beauty and the Beast retelling",
+        "Secret Garden retelling"
+      ],
+      "blurb": [
+        "Goldie Penhallow packs light, leaves first and has never seen a single seed come up. On the last night of a library contract she follows a deer’s call through a green door and lands in the Queen’s Garth, a walled royal garden in the forest kingdom of Hartmere. The door behind her turns to stone. The gate is a living hedge of wardthorn, locked tight because its roots are dry.",
+        "Inside is Elidyr, the stag prince the court calls the Iron Hart. In Hartmere your place at court is where your antlers reach, and his didn’t grow back last spring. He has shut himself in his dead father’s garden to wait out the year, and he would very much like to be left alone.",
+        "Goldie would like a garden. She starts digging before he has agreed to anything, argues with him as if he were anybody, and talks to his quince tree. Then two small knots push up on his brow in the middle of winter, when every other stag in Hartmere is bare. Everyone in the kingdom knows what that means except Goldie, and nobody will tell her.",
+        "Somebody shut off the garden’s water on purpose. The prince has to stand crowned at the Velvet Moot by midsummer, and the court is watching his head. And the one thing Goldie has never done is stay."
+      ],
+      "status": "coming-soon",
+      "group": "kingdoms"
+    },
+    {
+      "slug": "a-hearth-for-the-frost-king",
+      "title": "A Hearth for the Frost King",
+      "kicker": "A Fairy Tale Told in Gloves",
+      "collection": "fantasy",
+      "series": "The Kingdoms of His Creation",
+      "seriesNumber": 6,
+      "teaser": "He can’t touch anything warm. So he builds her a fire and sits outside the door.",
+      "tags": [
+        "Clean fantasy romance",
+        "Snow Queen retelling",
+        "Snowed in"
+      ],
+      "blurb": [
+        "Hedy Sorrell laughs behind her hand. She’s been too loud, too warm and too much for as long as she can remember, so she keeps herself turned down. Then, on the longest night of the year, she shoves a sticking revolving door one turn too far and walks out into a blizzard on the shore of a frozen lake.",
+        "Isarn, the Frost King of Wintercrown, is seven feet of ice-pale cold, and he has never held anyone. His skin draws the heat out of anything warm, and a fire makes him ill. He rolls Hedy into his bear coat without touching her, carries her to the one stone room in his palace of ice, and builds her the first hearth his kingdom has ever had. Then he sits on the floor outside the doorway all night, because that’s as close as he can get.",
+        "The pass is snowed shut until spring. The fuel won’t last that long. The king’s old advisor is sure that warmth once broke a Frost King and buried a valley, and the snow Isarn has to hold this year is the heaviest in a century. On top of all that, Isarn’s frost tells on him. It grows on every window he passes, and around Hedy it blooms as roses, so the whole palace reads his heart every morning before she can.",
+        "He can’t touch her. She can’t go to him. And when spring comes, her door home opens."
+      ],
+      "status": "coming-soon",
+      "group": "kingdoms"
+    },
+    {
+      "slug": "wren-and-the-night-prince",
+      "title": "Wren and the Night Prince",
+      "kicker": "A Fairy Tale at the Edge of Evening",
+      "collection": "fantasy",
+      "series": "Brides of the Dawn March",
+      "seriesNumber": 1,
+      "teaser": "He was made for her. But he would never ask her to surrender her freedom for his heart.",
+      "tags": [
+        "Christian fantasy romance",
+        "Clean romantasy",
+        "Portal fantasy"
+      ],
+      "blurb": [
+        "Wren Calloway has always been the useful one, the person everybody calls and nobody picks. One midsummer dusk she takes the first bean of the year down to the toadstool ring at the bottom of her garden, the way her grandmother taught her, and steps out into a thorn forest at the edge of evening. Before moonrise she’s locked in an iron wagon.",
+        "Caelan, prince of the Evening Court, tears the door off with his bare hands. He’s seven feet of scars and charcoal moth wings, his own people call him the Thorn, and he hasn’t sung in nine years. Wren threatens to pray for him, real loud. Then she sees his burned palms and scolds him for touching hot iron, and the moment she grabs his wrist his wings blaze silver in front of every warrior he has.",
+        "Fae can’t lie. His wings can’t either.",
+        "To stay with his fading little sister, Wren proposes a year-and-a-day handfast and writes the terms herself, right down to the one that ends it: if a way home ever opens, he won’t stand in it. He agrees to every word. But someone is cutting the living Weave under the Evening lands, the grey is creeping up to her window, and a smiling steward has worked out that the great ring he wants to strip opens to only two people: a prince who won’t sing, and the woman his wings chose.",
+        "A clean, closed-door fae romance about a woman who’s always been needed and a prince who’d rather lose her than keep her by anything but her choice."
+      ],
+      "status": "coming-soon",
+      "group": "dawn-march"
+    },
+    {
+      "slug": "margo-and-the-night-watchman",
+      "title": "Margo and the Night Watchman",
+      "kicker": "A Fairy Tale by Lamplight",
+      "collection": "fantasy",
+      "series": "Brides of the Dawn March",
+      "seriesNumber": 2,
+      "teaser": "She inspected buildings for a living. She hadn’t planned on inspecting her future husband.",
+      "tags": [
+        "Clean fantasy romance",
+        "Inspirational romantasy",
+        "Fantasy romantic comedy"
+      ],
+      "blurb": [
+        "Margo Pell is used to people groaning when she walks in. She tells the truth, she can’t pass a rotten board without saying so, and she has never once been anybody’s welcome sight.",
+        "Then a lighthouse door sticks, gives, and shuts behind her, and she is standing on a boardwalk over a lake she has never seen. A plank breaks. A huge man in a canvas duster catches her by the wrist, and gold light pours out of every seam of his coat.",
+        "Severin is the Hand of the Lamp-Mother. He does the hard jobs nobody else will touch, and his people call him the Cutter. He is cold to everyone. He says please to her. And his light has a terrible design: the farther she goes from him, the brighter it burns, until it burns him down.",
+        "By Lanthi law she has to marry him by the third sunset or stay under his watch for life. Margo picks marriage and writes the contract herself, in carbon copy. He adds two terms. She stays within his voice. She eats.",
+        "But a cold Reeve wants to drain the lake that guides the lost home, Margo has a paper in her pocket that could end the marriage, and Severin is keeping a secret about how his light could be put out for good.",
+        "The whole March can see how he feels about her. Margo is the last one to believe it, and if she can’t say it back, his light will take him with it."
+      ],
+      "status": "coming-soon",
+      "group": "dawn-march"
+    },
+    {
+      "slug": "kit-and-the-weightless-lord",
+      "title": "Kit and the Weightless Lord",
+      "kicker": "A Fairy Tale That Fell Up",
+      "collection": "fantasy",
+      "series": "Brides of the Dawn March",
+      "seriesNumber": 3,
+      "teaser": "She fell up. He fell down. Neither expected to fall in love.",
+      "tags": [
+        "Clean fantasy romance",
+        "Inspirational romantasy",
+        "Fantasy romantic comedy"
+      ],
+      "blurb": [
+        "Kit Malloy holds her own rope. People say “I’ve got you,” and then they get busy, so she ties every knot she hangs on herself.",
+        "Then a bunch of runaway party balloons tangles her line at dawn, and she falls up. Through the clouds, through the bottom of the sky, into a country of drifting islands where everyone falls toward what they love. She grabs the first solid thing she finds: the iron chain round the waist of a very tall, very surprised man.",
+        "Ossian, Lord of Plumb, was born with no down. He has worn ninety pounds of iron all his life, nobody has ever touched him without it, and his people call him heartless. In the Loft an island drifts the way its lord falls. Now Ossian falls toward Kit, and his whole island grinds along behind her to the shops.",
+        "The Gleaners’ Guild says anything that comes up through the Seam belongs to them, unless it’s a Loftborn’s mate. So Kit agrees to a tie with Ossian until Watchnight, when the Seam opens and whatever lets go goes home. She ties the knot herself, as a slip knot. He sees it and says nothing.",
+        "There’s one catch. If Kit loves anything up here, she won’t be able to let go."
+      ],
+      "status": "coming-soon",
+      "group": "dawn-march"
+    },
+    {
+      "slug": "the-smugglers-claim",
+      "title": "The Smuggler’s Claim",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 3,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-archive",
+      "title": "The Archive",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 4,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-hundredth-chance",
+      "title": "The Hundredth Chance",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 5,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-watcher-in-the-storm",
+      "title": "The Watcher in the Storm",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 6,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-sovereigns-code",
+      "title": "The Sovereign’s Code",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 7,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-debt-bride",
+      "title": "The Debt-Bride",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 8,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-winter-binding",
+      "title": "The Winter Binding",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 9,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-last-loop",
+      "title": "The Last Loop",
+      "collection": "fantasy",
+      "series": "The Nexival Chronicles",
+      "seriesNumber": 10,
+      "status": "coming-soon",
+      "group": "nexival",
+      "blurb": []
+    },
+    {
+      "slug": "the-weavers-daughter",
+      "title": "The Weaver’s Daughter",
+      "kicker": "Northamptonshire, 1557",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 1,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-armada-summer",
+      "title": "The Armada Summer",
+      "kicker": "Northamptonshire, 1588",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 2,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-kings-wood",
+      "title": "The King’s Wood",
+      "kicker": "Northamptonshire, 1627",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 3,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "a-kingdom-lost",
+      "title": "A Kingdom Lost",
+      "kicker": "Westminster, Christmas 1641",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 4,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "plague-and-fire",
+      "title": "Plague and Fire",
+      "kicker": "Westminster, the plague summer of 1665",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 5,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "across-the-water",
+      "title": "Across the Water",
+      "kicker": "Gravesend, 1689",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 6,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-tobacco-bride",
+      "title": "The Tobacco Bride",
+      "kicker": "Virginia, 1718",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 7,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-backcountry-road",
+      "title": "The Backcountry Road",
+      "kicker": "Virginia, 1744",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 8,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-rebels-wife",
+      "title": "The Rebel’s Wife",
+      "kicker": "South Carolina, 1778",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 9,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-kentucky-road",
+      "title": "The Kentucky Road",
+      "kicker": "Kentucky, 1801",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 10,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "hurricane-creek",
+      "title": "Hurricane Creek",
+      "kicker": "Allen County, Kentucky, 1822",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 11,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "coming-home-to-scottsville",
+      "title": "Coming Home to Scottsville",
+      "kicker": "Scottsville, Kentucky, 1878",
+      "collection": "historical",
+      "series": "The Whitney Family Saga",
+      "seriesNumber": 12,
+      "status": "coming-soon",
+      "group": "whitney-saga",
+      "blurb": []
+    },
+    {
+      "slug": "the-first-wagon",
+      "title": "The First Wagon",
+      "kicker": "The foothills of the Caucasus, about 3000 BCE",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 1,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-copper-dagger",
+      "title": "The Copper Dagger",
+      "kicker": "Northern Italy, about 2550 BCE",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 2,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-moated-village",
+      "title": "The Moated Village",
+      "kicker": "The Po plain, about 1150 BCE",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 3,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "river-gold",
+      "title": "River Gold",
+      "kicker": "The Rhine, 390 BCE",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 4,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "caesars-shadow",
+      "title": "Caesar’s Shadow",
+      "kicker": "Gaul, 58 BCE",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 5,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-last-legion",
+      "title": "The Last Legion",
+      "kicker": "Kent, 407",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 6,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-queens-road",
+      "title": "The Queen’s Road",
+      "kicker": "Canterbury, 597",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 7,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "domesday",
+      "title": "Domesday",
+      "kicker": "Westminster, Christmas Day 1066",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 8,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-cantelupe-manor",
+      "title": "The Cantelupe Manor",
+      "kicker": "Bedfordshire, 1205",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 9,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-marcher-lords-daughter",
+      "title": "The Marcher Lord’s Daughter",
+      "kicker": "Herefordshire, 1321",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 10,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-pencombe-rolls",
+      "title": "The Pencombe Rolls",
+      "kicker": "Herefordshire, 1344",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 11,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "after-the-pestilence",
+      "title": "After the Pestilence",
+      "kicker": "London, 1349",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 12,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-sun-in-splendour",
+      "title": "The Sun in Splendour",
+      "kicker": "Northamptonshire, Easter 1464",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 13,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "bosworth-field",
+      "title": "Bosworth Field",
+      "kicker": "London, July 1483",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 14,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": []
+    },
+    {
+      "slug": "the-kings-keeper",
+      "title": "The King’s Keeper",
+      "kicker": "Sheen Palace, 1497",
+      "collection": "historical",
+      "series": "The Whitney Family Saga: The Ancient Roads",
+      "seriesNumber": 15,
+      "status": "coming-soon",
+      "group": "ancient-roads",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-guides-promise",
+      "title": "The Guide’s Promise",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 1,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-rivals-secret",
+      "title": "The Rival’s Secret",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 2,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-horsemans-daughter",
+      "title": "The Horseman’s Daughter",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 3,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-war-brides-lie",
+      "title": "The War Bride’s Lie",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 4,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-land-we-lost",
+      "title": "The Land We Lost",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 5,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-widows-choice",
+      "title": "The Widow’s Choice",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 6,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-sheriffs-daughter",
+      "title": "The Sheriff’s Daughter",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 7,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": []
+    },
+    {
+      "slug": "the-secret-keeper",
+      "title": "The Secret Keeper",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 8,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-doctors-wife",
+      "title": "The Doctor’s Wife",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 9,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-barn-dance-waltz",
+      "title": "The Barn Dance Waltz",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 10,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-belle-of-the-fair",
+      "title": "The Belle of the Fair",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 11,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-general-store-girl",
+      "title": "The General Store Girl",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 12,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-christmas-proposal",
+      "title": "The Christmas Proposal",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 13,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-valentines-day-pact",
+      "title": "The Valentine’s Day Pact",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 14,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-christmas-wedding-that-never-was",
+      "title": "The Christmas Wedding That Never Was",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 15,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-fourth-of-july-goodbye",
+      "title": "The Fourth of July Goodbye",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 16,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-halloween-masquerade",
+      "title": "The Halloween Masquerade",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 17,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-new-years-kiss-that-never-happened",
+      "title": "The New Year’s Kiss That Never Happened",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 18,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-thanksgiving-letter",
+      "title": "The Thanksgiving Letter",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 19,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-last-letter",
+      "title": "The Last Letter",
+      "collection": "romance",
+      "series": "The Lost Letters",
+      "seriesNumber": 20,
+      "status": "coming-soon",
+      "group": "lost-letters",
+      "blurb": [],
+      "cover": null
+    },
+    {
+      "slug": "the-silent-bride-of-trammel-creek",
+      "title": "The Silent Bride of Trammel Creek",
+      "kicker": "A clean Amish romance of faith, family and second chances.",
+      "collection": "romance",
+      "series": "Trammel Creek",
+      "seriesNumber": 1,
+      "teaser": "A silent stranger by a rising creek. A widower who couldn’t walk away.",
+      "tags": [
+        "Amish romance",
+        "Inspirational romance",
+        "Clean romance"
+      ],
+      "status": "coming-soon",
+      "group": "trammel-creek",
+      "blurb": []
+    },
+    {
+      "slug": "the-door-between-us",
+      "title": "The Door Between Us",
+      "kicker": "A clean Amish marriage-of-convenience romance on Trammel Creek.",
+      "collection": "romance",
+      "series": "Trammel Creek",
+      "seriesNumber": 2,
+      "teaser": "He wanted a sensible wife. Then she climbed down from the wagon.",
+      "tags": [
+        "Amish romance",
+        "Marriage of convenience",
+        "Inspirational romance"
+      ],
+      "status": "coming-soon",
+      "group": "trammel-creek",
+      "blurb": []
+    },
+    {
+      "slug": "the-matchmakers-mistake",
+      "title": "The Matchmaker’s Mistake",
+      "kicker": "A clean, faith-filled Plain romance from Allen County, Kentucky.",
+      "collection": "romance",
+      "series": "Trammel Creek",
+      "seriesNumber": 3,
+      "teaser": "She’s matched half of Trammel Creek. She’s never once looked beside her.",
+      "tags": [
+        "Plain (Mennonite) romance",
+        "Friends to lovers",
+        "Inspirational romance"
+      ],
+      "status": "coming-soon",
+      "group": "trammel-creek",
+      "blurb": []
+    },
+    {
+      "slug": "out-loud",
+      "title": "Out Loud",
+      "kicker": "She says everything out loud. He’s never said one word too many.",
+      "collection": "romance",
+      "series": "Trammel Creek",
+      "seriesNumber": 4,
+      "teaser": "Can a woman who says too much and a man who says too little find the one thing they both need to say out loud?",
+      "tags": [
+        "Inspirational romance",
+        "Slow burn",
+        "Opposites attract"
+      ],
+      "blurb": [
+        "Jenna Taylor has never once been accused of being quiet. She talks to cows, to her best friend on her nursing-home breaks, and to anybody who’ll stand still long enough. So when a man in a black hat rides past while she’s in a ditch in the April rain, cutting a heifer out of the wire, and just stares and rides on without a word, she laughs at him.",
+        "Seven weeks later he’s living on the farm next door.",
+        "Daniel Nolt was raised Plain at Trammel Creek, two days south by buggy. He lights a lamp under a perfectly good light bulb. He answers questions in one word. And when Jenna’s father is badly hurt in the milking parlor, Daniel flips the first switch of his life and starts milking sixty cows beside her twice a day.",
+        "Then the milk hauler drops their dairy, and the only land that can save it is Daniel’s eighty-six acres of honeysuckle. Fencing it by October means working side by side every day, all summer long. Jenna falls hard for the quiet man who keeps showing up. But Daniel hasn’t told her why he really came north, and his family is waiting for him to come home and take over his father’s sawmill.",
+        "She can’t leave her father’s cows. He can’t leave his father’s saw. And neither of them will ask the other to give up everything.",
+        "Can a woman who says too much and a man who says too little find the one thing they both need to say out loud?"
+      ],
+      "status": "coming-soon",
+      "group": "trammel-creek"
+    },
+    {
+      "slug": "she-got-pregnant-at-the-executive-inn",
+      "title": "She Got Pregnant at the Executive Inn",
+      "kicker": "…Ain’t Sure by Who",
+      "collection": "southern",
+      "series": "The Love and Lies at Lot Nine",
+      "status": "coming-soon",
+      "teaser": "The next scandal from Lot Nine is on its way.",
+      "tags": [
+        "Southern Comedy"
+      ],
+      "blurb": [],
+      "group": "lot-nine"
     }
   ]
 }

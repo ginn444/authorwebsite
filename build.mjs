@@ -21,6 +21,7 @@ const isSoon = (b) => b.status === 'coming-soon';
 const hasCover = (b) => b.cover !== null;
 const coverPath = (b) => `assets/covers/${b.slug}.jpg`;
 const hasPage = (b) => !isSoon(b) || (b.blurb && b.blurb.length > 0);
+const byline = (b) => b.byline || site.name;
 const seriesLine = (b) => (b.series ? b.series + (b.seriesNumber ? ` · Book ${b.seriesNumber}` : '') : '');
 const groups = site.upcomingGroups || [];
 const upcoming = () => books.filter(isSoon);
@@ -97,22 +98,23 @@ function footer(base) {
 function cover(b, base, { size = 'card', eager = false } = {}) {
   if (!hasCover(b)) {
     return `<div class="cover cover--type cover--${size}" role="img" aria-label="${esc(b.title)} — cover coming soon">
-      <span class="cover__type-by">JR Whitney</span>
+      <span class="cover__type-by">${esc(byline(b))}</span>
       <span class="cover__type-title">${esc(b.title)}</span>
       <span class="cover__type-note">Cover reveal coming soon</span>
     </div>`;
   }
-  return `<img class="cover cover--${size}" src="${base}${coverPath(b)}" width="640" height="960" alt="${esc(b.title)} by JR Whitney — book cover" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
+  return `<img class="cover cover--${size}" src="${base}${coverPath(b)}" width="640" height="960" alt="${esc(b.title)} by ${esc(byline(b))} — book cover" ${eager ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
 }
 
-function card(b, base) {
+function card(b, base, { inGroup = false } = {}) {
   const href = hasPage(b) ? `${base}books/${b.slug}/` : null;
   const buy = amazonUrl(b);
-  const img = `${cover(b, base)}${isSoon(b) ? '<span class="ribbon">Coming Soon</span>' : ''}`;
+  const img = `${cover(b, base)}${isSoon(b) && !inGroup ? '<span class="ribbon">Coming Soon</span>' : ''}`;
+  const line = inGroup ? (b.seriesNumber ? `Book ${b.seriesNumber}` : '') : seriesLine(b);
   return `<li class="card${isSoon(b) ? ' card--soon' : ''}">
     ${href ? `<a class="card__cover" href="${href}" aria-label="${esc(b.title)}">${img}</a>` : `<div class="card__cover">${img}</div>`}
     <div class="card__body">
-      ${b.series ? `<p class="card__series">${esc(seriesLine(b))}</p>` : ''}
+      ${line ? `<p class="card__series">${esc(line)}</p>` : ''}
       <h3 class="card__title">${href ? `<a href="${href}">${esc(b.title)}</a>` : esc(b.title)}${b.spice ? ' <span title="Spicy" aria-label="Spicy">🌶️</span>' : ''}</h3>
       ${b.kicker ? `<p class="card__kicker">${esc(b.kicker)}</p>` : ''}
       ${b.teaser ? `<p class="card__teaser">${esc(b.teaser)}</p>` : ''}
@@ -153,14 +155,15 @@ function home() {
     })
     .join('\n\n');
 
-  const soonCovers = upcoming().filter(hasCover).slice(0, 6);
+  const liveGroups = groups.filter((g) => upcoming().some((b) => b.group === g.id));
+  const soonCovers = liveGroups.map((g) => upcoming().find((b) => b.group === g.id && hasCover(b))).filter(Boolean).slice(0, 8);
   const soonTeaser = upcoming().length ? `<section class="soon" aria-labelledby="soon-title">
   <div class="wrap">
     <header class="shelf__head">
       <p class="script">On the way</p>
       <h2 id="soon-title">Coming Soon</h2>
       ${flourish}
-      <p class="shelf__intro">${upcoming().length} more stories are in the works${groups.length ? ` across ${groups.length} series` : ''}.</p>
+      <p class="shelf__intro">${upcoming().length} more stories are in the works${liveGroups.length > 1 ? ` across ${liveGroups.length} series` : ''}.</p>
     </header>
     <ul class="soon__row" role="list" aria-hidden="true">
       ${soonCovers.map((b) => `<li><img class="cover" src="${coverPath(b)}" width="640" height="960" alt="" loading="lazy" decoding="async"></li>`).join('\n      ')}
@@ -182,7 +185,7 @@ function home() {
 
   return `${head({
     title: `${site.name} — ${site.role}`,
-    description: `${site.tagline} Browse ${published.length} books by JR Whitney: small-town romance, Southern comedy, romantic suspense, memoir and more.`,
+    description: `${site.tagline} Browse ${published.length} books by JR Whitney: small-town romance, Southern comedy, fairy-tale and historical romance, memoir and more.`,
     path: '',
     base,
     jsonld,
@@ -309,8 +312,8 @@ function bookPage(b) {
     '@context': 'https://schema.org',
     '@type': 'Book',
     name: b.title,
-    author: { '@type': 'Person', name: site.name, url: site.url + '/' },
-    description: b.teaser,
+    author: b.byline ? { '@type': 'Person', name: b.byline } : { '@type': 'Person', name: site.name, url: site.url + '/' },
+    description: b.teaser || b.blurb.find((p) => !p.startsWith('## ') && !p.startsWith('- ')) || '',
     inLanguage: 'en',
     ...(hasCover(b) ? { image: `${site.url}/${coverPath(b)}` } : {}),
     ...(b.pages ? { numberOfPages: b.pages } : {}),
@@ -319,7 +322,7 @@ function bookPage(b) {
 
   return `${head({
     title: `${b.title} — ${site.name}`,
-    description: b.teaser,
+    description: b.teaser || `${b.title} by ${byline(b)}.`,
     path: `books/${b.slug}/`,
     base,
     image: hasCover(b) ? coverPath(b) : null,
@@ -340,7 +343,7 @@ ${nav(base)}
         <p class="eyebrow">${esc(b.series ? seriesLine(b) : col.title)}</p>
         <h1 class="book__title">${esc(b.title)}${b.spice ? ' <span title="Spicy" aria-label="Spicy">🌶️</span>' : ''}</h1>
         ${b.kicker ? `<p class="book__kicker">${esc(b.kicker)}</p>` : ''}
-        <p class="book__by">by JR Whitney</p>
+        <p class="book__by${b.byline ? ' book__by--plain' : ''}">${esc(b.bylineNote || `by ${byline(b)}`)}</p>
         <ul class="tags" role="list">${(b.tags || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
         <p class="book__actions">
           ${buy ? `<a class="btn btn--gold btn--lg" href="${buy}" ${ext}>Buy on Amazon</a>` : soon ? `<a class="btn btn--gold btn--lg" href="${esc(site.amazonAuthor)}" ${ext}>Follow on Amazon for release news</a>` : `<a class="btn btn--gold btn--lg" href="${esc(site.amazonAuthor)}" ${ext}>Find it on Amazon</a>`}
@@ -356,7 +359,7 @@ ${nav(base)}
       <p class="script">${isSoon(b) ? 'Coming soon' : 'About the book'}</p>
       ${flourish}
       <div class="prose">
-        ${b.blurb.length ? renderBlurb(b) : `<p>${esc(b.teaser)}</p><p>Follow JR Whitney on Amazon to hear the moment it’s released.</p>`}
+        ${b.blurb.length ? renderBlurb(b) : `<p>${esc(b.teaser || '')}</p>${soon ? '<p>Follow JR Whitney on Amazon to hear the moment it’s released.</p>' : ''}`}
       </div>
       ${soon ? '' : `<p><a class="btn btn--wine btn--lg" href="${buy || esc(site.amazonAuthor)}" ${ext}>Get your copy on Amazon</a></p>`}
     </article>
@@ -391,20 +394,29 @@ function comingSoon() {
   const base = '../';
   const sections = groups
     .map((g, i) => {
-      const list = upcoming().filter((b) => b.group === g.id);
-      if (!list.length) return '';
-      return `<section class="shelf${i % 2 ? ' shelf--alt' : ''}" id="${g.id}" aria-labelledby="${g.id}-title">
+      const all = upcoming().filter((b) => b.group === g.id);
+      if (!all.length) return '';
+      const list = all.filter((b) => hasCover(b) || b.teaser);
+      const planned = all.filter((b) => !list.includes(b));
+      const out = g.outNow && bySlug[g.outNow.book];
+      return `<section class="shelf ${i % 2 ? 'shelf--alt' : 'shelf--plain'}" id="${g.id}" aria-labelledby="${g.id}-title">
   <div class="wrap">
     <header class="shelf__head">
       ${g.script ? `<p class="script">${esc(g.script)}</p>` : ''}
       <h2 id="${g.id}-title">${esc(g.title)}</h2>
       ${flourish}
       ${g.intro ? `<p class="shelf__intro">${esc(g.intro)}</p>` : ''}
-      ${g.outNow ? `<p class="shelf__more"><a href="${base}#${g.outNow.collection}">${esc(g.outNow.label)}</a></p>` : ''}
+      ${out ? `<p class="shelf__more"><a href="${base}books/${out.slug}/">${esc(g.outNow.label)}</a></p>` : ''}
     </header>
-    <ul class="grid" role="list">
-      ${list.map((b) => card(b, base)).join('\n      ')}
-    </ul>
+    ${list.length ? `<ul class="grid" role="list">
+      ${list.map((b) => card(b, base, { inGroup: true })).join('\n      ')}
+    </ul>` : ''}
+    ${planned.length ? `<div class="planned">
+      <h3>${list.length ? 'Also on the way' : 'On the way'}</h3>
+      <ol role="list">
+        ${planned.map((b) => `<li>${b.seriesNumber ? `<span>Book ${b.seriesNumber}</span> ` : ''}${esc(b.title)}</li>`).join('\n        ')}
+      </ol>
+    </div>` : ''}
   </div>
 </section>`;
     })

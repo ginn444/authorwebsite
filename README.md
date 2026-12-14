@@ -56,10 +56,15 @@ Add an entry to `books` in `data/site.json`:
 - Save the cover as `assets/covers/my-new-book.jpg` (about 640 × 960 pixels works well). If there is no cover yet, add `"cover": null` and the site draws a title card in its place.
 - In `blurb`, start a line with `## ` to make it a small heading and with `- ` to make it a bullet.
 - For a book in a series, add `"series": "Series Name"` and `"seriesNumber": 2`.
+- For a book published under another name, add `"byline": "Name on the cover"`. It replaces “by JR Whitney” on that book’s page. Add `"bylineNote": "Written as …"` if you want different wording for that line.
 
 ### Add a Coming Soon book
 
 Same as above, plus `"status": "coming-soon"` and a `"group"` that matches an `id` in `site.upcomingGroups` (that decides which series heading it sits under on the Coming Soon page). When the book is released, delete those two lines and add its `published` date and `asin`.
+
+On the Coming Soon page a book gets a full card if it has a cover or a `teaser`. A book with neither (`"cover": null` and no teaser) is listed by title under “Also on the way”. A book only gets its own page once it has a `blurb`.
+
+Each entry in `site.upcomingGroups` is one series heading on that page: `title`, a short `script` line above it, an `intro`, and optionally `outNow` (`book` is the slug of a published book to link to, `label` is the link text).
 
 ### Change the featured book or the covers at the top
 

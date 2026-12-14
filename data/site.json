@@ -1,16 +1,16 @@
 {
   "site": {
     "name": "JR Whitney",
-    "role": "International Romance Novelist",
-    "tagline": "Heartfelt romance with a side of Southern sass—from small-town Kentucky to fairy-tale kingdoms.",
+    "role": "Author",
+    "tagline": "Heartfelt romances nestled in the charm and nostalgia of small-town America.",
     "url": "https://ginn444.github.io/authorwebsite",
     "amazonAuthor": "https://www.amazon.com/stores/JR-Whitney/author/B0F9XHSK78",
     "heroCovers": [
+      "a-choice-of-emblems",
       "where-love-gathers",
-      "ashes-and-honey",
       "the-bride-of-the-stone-king"
     ],
-    "featured": "hidden-ridge",
+    "featured": "ashes-and-honey",
     "bio": [
       "JR Whitney is a passionate storyteller who brings to life heartfelt romances nestled in the charm and nostalgia of small-town America. Known for crafting unforgettable tales filled with warmth, grit, and slow-burning love, JR writes stories where ordinary days hold extraordinary moments, and where love often blooms in the least expected places.",
       "A lifelong daydreamer and devoted observer of human nature, JR draws inspiration from the cozy hum of wraparound porches, the laughter echoing through autumn festivals, and the quiet resilience of characters rooted in legacy. Every novel is infused with a deep appreciation for family, tradition, and the kind of love that anchors you even in life’s most uncertain seasons.",
@@ -20,15 +20,14 @@
       {
         "id": "romance",
         "title": "Romance Novels",
-        "script": "Fall in love",
+        "script": "Love stories",
         "intro": "Small towns, slow burns, and second chances—with a little suspense and a Regency scandal for good measure."
       },
       {
-        "id": "southern",
-        "title": "Southern-Fried Romance & Comedy",
-        "script": "Bless your heart",
-        "dark": true,
-        "intro": "Trailer park soap operas, church-potluck scandals, and second chances served with sweet tea and side-eye—including The Love and Lies at Lot Nine series."
+        "id": "historical",
+        "title": "Historical Fiction & Family Sagas",
+        "script": "Through the ages",
+        "intro": "Elizabethan romance from The Whitney Family Saga: The Cheshire Whitneys, and Kentucky family novels from The Whitney Line."
       },
       {
         "id": "fantasy",
@@ -37,11 +36,10 @@
         "intro": "Fairy-tale romance from The Kingdoms of His Creation and fated-mates sci-fi romance from The Nexival Chronicles."
       },
       {
-        "id": "historical",
-        "title": "Historical Fiction & Family Sagas",
-        "script": "Through the ages",
-        "dark": true,
-        "intro": "Elizabethan romance from The Whitney Family Saga: The Cheshire Whitneys, and Kentucky family novels from The Whitney Line."
+        "id": "memoir",
+        "title": "Memoir & Faith",
+        "script": "From the heart",
+        "intro": "True stories of family, faith, and holding on."
       },
       {
         "id": "fiction",
@@ -50,10 +48,10 @@
         "intro": "Short stories and drama for when you want a different kind of page-turner."
       },
       {
-        "id": "memoir",
-        "title": "Memoir & Faith",
-        "script": "From the heart",
-        "intro": "True stories of family, faith, and holding on."
+        "id": "southern",
+        "title": "Southern-Fried Romance & Comedy",
+        "script": "Southern comedy",
+        "intro": "Trailer park soap operas, church-potluck scandals, and second chances served with sweet tea and side-eye—including The Love and Lies at Lot Nine series."
       },
       {
         "id": "heritage",
@@ -64,11 +62,11 @@
     ],
     "genres": [
       "Small-Town Romance",
-      "Southern Comedy",
-      "Fairy-Tale & Fantasy Romance",
       "Historical Romance",
+      "Fairy-Tale Romance",
       "Romantic Suspense",
-      "Memoir & Faith"
+      "Memoir & Faith",
+      "Southern Comedy"
     ],
     "upcomingGroups": [
       {

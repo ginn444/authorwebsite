@@ -49,11 +49,11 @@ function head({ title, description, path, base, image, jsonld }) {
 <meta property="og:url" content="${esc(url)}">
 <meta property="og:image" content="${esc(img)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2e0a18">
+<meta name="theme-color" content="#fbf9f5">
 <link rel="icon" href="${base}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${base}assets/css/style.css">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
@@ -135,10 +135,10 @@ function home() {
   const published = books.filter((b) => !isSoon(b));
 
   const sections = site.collections
-    .map((c) => {
+    .map((c, i) => {
       const list = books.filter((b) => b.collection === c.id && !isSoon(b));
       const more = upcoming().filter((b) => b.collection === c.id).length;
-      return `<section class="shelf${c.dark ? ' shelf--dark' : ''}" id="${c.id}" aria-labelledby="${c.id}-title">
+      return `<section class="shelf${i % 2 ? ' shelf--alt' : ''}" id="${c.id}" aria-labelledby="${c.id}-title">
   <div class="wrap">
     <header class="shelf__head">
       <p class="script">${esc(c.script)}</p>
@@ -198,7 +198,6 @@ ${nav(base)}
     <div class="hero__copy">
       <p class="eyebrow">${esc(site.role)}</p>
       <h1 class="hero__name">JR Whitney</h1>
-      <p class="hero__script">Where love gathers</p>
       <p class="hero__tagline">${esc(site.tagline)}</p>
       <p class="hero__actions">
         <a class="btn btn--gold btn--lg" href="#books">Browse the books</a>
@@ -399,7 +398,7 @@ function comingSoon() {
       const list = all.filter((b) => hasCover(b) || b.teaser);
       const planned = all.filter((b) => !list.includes(b));
       const out = g.outNow && bySlug[g.outNow.book];
-      return `<section class="shelf ${i % 2 ? 'shelf--alt' : 'shelf--plain'}" id="${g.id}" aria-labelledby="${g.id}-title">
+      return `<section class="shelf${i % 2 ? ' shelf--alt' : ''}" id="${g.id}" aria-labelledby="${g.id}-title">
   <div class="wrap">
     <header class="shelf__head">
       ${g.script ? `<p class="script">${esc(g.script)}</p>` : ''}

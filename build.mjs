@@ -115,7 +115,7 @@ function card(b, base, { inGroup = false } = {}) {
     ${href ? `<a class="card__cover" href="${href}" aria-label="${esc(b.title)}">${img}</a>` : `<div class="card__cover">${img}</div>`}
     <div class="card__body">
       ${line ? `<p class="card__series">${esc(line)}</p>` : ''}
-      <h3 class="card__title">${href ? `<a href="${href}">${esc(b.title)}</a>` : esc(b.title)}${b.spice ? ' <span title="Spicy" aria-label="Spicy">🌶️</span>' : ''}</h3>
+      <h3 class="card__title">${href ? `<a href="${href}">${esc(b.title)}</a>` : esc(b.title)}</h3>
       ${b.kicker ? `<p class="card__kicker">${esc(b.kicker)}</p>` : ''}
       ${b.teaser ? `<p class="card__teaser">${esc(b.teaser)}</p>` : ''}
       ${href || buy ? `<p class="card__actions">
@@ -340,7 +340,7 @@ ${nav(base)}
       </div>
       <div class="book__copy">
         <p class="eyebrow">${esc(b.series ? seriesLine(b) : col.title)}</p>
-        <h1 class="book__title">${esc(b.title)}${b.spice ? ' <span title="Spicy" aria-label="Spicy">🌶️</span>' : ''}</h1>
+        <h1 class="book__title">${esc(b.title)}</h1>
         ${b.kicker ? `<p class="book__kicker">${esc(b.kicker)}</p>` : ''}
         <p class="book__by${b.byline ? ' book__by--plain' : ''}">${esc(b.bylineNote || `by ${byline(b)}`)}</p>
         <ul class="tags" role="list">${(b.tags || []).map((t) => `<li>${esc(t)}</li>`).join('')}</ul>

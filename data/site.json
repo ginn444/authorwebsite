@@ -123,16 +123,6 @@
         "title": "Trammel Creek",
         "script": "Faith, family & love",
         "intro": "Clean, faith-filled Amish and Plain romances from Allen County, Kentucky."
-      },
-      {
-        "id": "lot-nine",
-        "title": "The Love and Lies at Lot Nine",
-        "script": "Bless your heart",
-        "intro": "A trailer park soap opera series.",
-        "outNow": {
-          "book": "she-set-the-trailer-on-fire-after-bible-study",
-          "label": "The first two books are out now"
-        }
       }
     ]
   },
@@ -1617,20 +1607,6 @@
       ],
       "status": "coming-soon",
       "group": "trammel-creek"
-    },
-    {
-      "slug": "she-got-pregnant-at-the-executive-inn",
-      "title": "She Got Pregnant at the Executive Inn",
-      "kicker": "…Ain’t Sure by Who",
-      "collection": "southern",
-      "series": "The Love and Lies at Lot Nine",
-      "status": "coming-soon",
-      "teaser": "The next scandal from Lot Nine is on its way.",
-      "tags": [
-        "Southern Comedy"
-      ],
-      "blurb": [],
-      "group": "lot-nine"
     }
   ]
 }

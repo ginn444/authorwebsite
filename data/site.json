@@ -1,0 +1,417 @@
+{
+  "site": {
+    "name": "JR Whitney",
+    "role": "International Romance Novelist",
+    "tagline": "Heartfelt small-town romance with a side of Southern sass.",
+    "url": "https://ginn444.github.io/authorwebsite",
+    "amazonAuthor": "https://www.amazon.com/stores/JR-Whitney/author/B0F9XHSK78",
+    "heroCovers": [
+      "where-love-gathers",
+      "ashes-and-honey",
+      "she-set-the-trailer-on-fire-after-bible-study"
+    ],
+    "featured": "hidden-ridge",
+    "bio": [
+      "JR Whitney is a passionate storyteller who brings to life heartfelt romances nestled in the charm and nostalgia of small-town America. Known for crafting unforgettable tales filled with warmth, grit, and slow-burning love, JR writes stories where ordinary days hold extraordinary moments, and where love often blooms in the least expected places.",
+      "A lifelong daydreamer and devoted observer of human nature, JR draws inspiration from the cozy hum of wraparound porches, the laughter echoing through autumn festivals, and the quiet resilience of characters rooted in legacy. Every novel is infused with a deep appreciation for family, tradition, and the kind of love that anchors you even in life’s most uncertain seasons.",
+      "When not writing, JR can be found sipping coffee at sunrise, getting lost on winding country roads, or curled up with her dog reading a novel beneath a quilt."
+    ],
+    "collections": [
+      {
+        "id": "romance",
+        "title": "Romance Novels",
+        "script": "Fall in love",
+        "intro": "Small towns, slow burns, and second chances—love stories rooted in Kentucky soil."
+      },
+      {
+        "id": "southern",
+        "title": "Southern-Fried Romance & Comedy",
+        "script": "Bless your heart",
+        "intro": "Trailer park soap operas, church-potluck scandals, and second chances served with sweet tea and side-eye—including The Love and Lies at Lot Nine series.",
+        "dark": true
+      },
+      {
+        "id": "fiction",
+        "title": "More Fiction",
+        "script": "Something different",
+        "intro": "Short stories and drama for when you want a different kind of page-turner."
+      },
+      {
+        "id": "memoir",
+        "title": "Memoir & Faith",
+        "script": "From the heart",
+        "intro": "True stories of family, faith, and holding on."
+      },
+      {
+        "id": "heritage",
+        "title": "Family History & Genetics",
+        "script": "Deep roots",
+        "intro": "Research that follows the Whitney line across thousands of years."
+      }
+    ],
+    "genres": [
+      "Small-Town Romance",
+      "Southern Comedy",
+      "Romantic Suspense",
+      "Fantasy Romance",
+      "Historical Fiction",
+      "Memoir & Faith"
+    ],
+    "upcomingGroups": [
+      {
+        "id": "lot-nine",
+        "title": "The Love and Lies at Lot Nine",
+        "script": "Bless your heart",
+        "intro": "A trailer park soap opera series."
+      },
+      {
+        "id": "standalone",
+        "title": "Standalone Novels",
+        "script": "Something different",
+        "intro": ""
+      }
+    ]
+  },
+  "books": [
+    {
+      "slug": "cedar-hollow",
+      "title": "Cedar Hollow",
+      "kicker": "A Southern Gothic Romance Novel",
+      "collection": "romance",
+      "published": "February 14, 2025",
+      "pages": 101,
+      "asin": "B0DVTC81G3",
+      "teaser": "A story of obsession, redemption, and the love that never let go.",
+      "tags": [
+        "Southern Gothic",
+        "Christian Romance",
+        "Second Chance"
+      ],
+      "blurb": [
+        "## SOUTHERN GOTHIC CHRISTIAN CONTEMPORARY LYRIC STYLE",
+        "Some loves are gentle. Some loves are kind. Some loves are meant to last a lifetime.",
+        "But some loves burn.",
+        "Some loves break.",
+        "Some loves run away—only to come back when you least expect it.",
+        "Clara Holloway once believed Jesse would never leave Cedar Hollow.",
+        "She was wrong.",
+        "Now, years later, she has built her life on the land they once ran wild on. But ghosts linger. And when a familiar song drifts through the church doors one Sunday morning, she turns—",
+        "And there he is.",
+        "Older. Different. A father. A preacher. A man she no longer knows.",
+        "Or does she?",
+        "A story of obsession, redemption, and the love that never let go, Cedar Hollow is a hauntingly beautiful novel about the long road home."
+      ]
+    },
+    {
+      "slug": "where-love-gathers",
+      "title": "Where Love Gathers",
+      "kicker": "A Farmers Market Love Story",
+      "collection": "romance",
+      "published": "March 5, 2025",
+      "pages": 164,
+      "asin": "B0DZGFJV5M",
+      "teaser": "A story of love, legacy, and the power of finding home in the most unexpected places.",
+      "tags": [
+        "Small-Town Romance",
+        "Enemies to Lovers"
+      ],
+      "blurb": [
+        "## A FARMERS MARKET LOVE STORY",
+        "When a determined small-town woman clashes with an ambitious city developer over the fate of her beloved hometown, unexpected sparks fly. As their battle intensifies, both must confront their past wounds and decide if love is worth more than the legacies they’re fighting to protect.",
+        "Ella Grey has spent her life preserving the legacy of Walnut Inn, the heart of her family’s small-town bed-and-breakfast. Nestled in the picturesque town of Walnut Creek, the inn represents generations of hard work and cherished memories. But when a wealthy development company sets its sights on turning nearby Sweetwater Park into a luxury resort, Ella knows she must fight to protect her home and way of life.",
+        "Enter Luke Allen—an ambitious and reserved Nashville developer sent to oversee the project. Torn between loyalty to his powerful father and his growing appreciation for Walnut Creek’s charm, Luke struggles with the weight of his responsibilities. From the moment he meets Ella, their fiery clashes ignite more than just frustration. She sees him as the enemy threatening everything she loves, while he views her resistance as naive and impractical.",
+        "As the town gears up for its annual Harvest Festival, Ella and Luke find themselves repeatedly thrown together. Despite their differences, an undeniable attraction begins to simmer beneath their heated debates. When Ella learns of Luke's fraught relationship with his domineering father and his secret doubts about the resort project, she starts to question her assumptions. Meanwhile, Luke discovers that Ella's strength and passion stem from a family that loves her.",
+        "Just as Ella and Luke begin to lower their guards, a long-held betrayal surfaces—one that threatens not only their fragile truce but also the future of Walnut Creek. With the town’s fate hanging in the balance, Ella must decide if she can trust Luke, while he must prove that love—and doing what’s right—matter more than family expectations and business deals.",
+        "In a heartwarming and deeply emotional journey, Ella and Luke must confront their own pride and prejudices to forge a future neither expected but both desperately need. Where Love Gathers is a story of love, legacy, and the power of finding home in the most unexpected places."
+      ]
+    },
+    {
+      "slug": "blind-spot",
+      "title": "Blind Spot",
+      "kicker": "A Slow-Burn Romantic Comedy",
+      "collection": "romance",
+      "published": "April 2025",
+      "asin": "B0F282M38T",
+      "spice": true,
+      "teaser": "Love isn’t about logic—it’s about finding the one person you never saw coming.",
+      "tags": [
+        "Romantic Comedy",
+        "Slow Burn"
+      ],
+      "blurb": [
+        "## Blind Spot – A Slow-Burn Romantic Comedy That Will Keep You Hooked!",
+        "Barbie Todd has a plan. After a string of heartbreaks, she’s convinced that physical attraction is the real problem in relationships. Her solution? A bold experiment—date without looking. No distractions, no chemistry-induced mistakes. Just deep, meaningful emotional connections.",
+        "But when Cal Campbell—the infuriatingly charming, ruggedly handsome contractor—walks into her bookstore to handle the renovations, her grand plan starts to unravel. He’s cocky, effortlessly flirtatious, and absolutely not part of her experiment. And yet, every time he calls her “Sweetheart” with that teasing grin, her resolve weakens.",
+        "As Barbie embarks on a series of logical, compatibility-driven blind dates, she finds herself comparing every safe, stable man to the one who makes her pulse race. The one who sees her, challenges her, and—worst of all—makes her feel.",
+        "With witty banter, undeniable chemistry, and a romance that builds until it’s impossible to ignore, Blind Spot is a laugh-out-loud slow-burn that proves love isn’t about logic—it’s about finding the one person you never saw coming.",
+        "Perfect for fans of Emily Henry, Tessa Bailey, and Ali Hazelwood, this romantic comedy will have you swooning, laughing, and rooting for love in all its messy, unexpected glory.",
+        "Will Barbie stick to her plan, or will Cal prove that the best kind of love is the one that defies all the rules?"
+      ]
+    },
+    {
+      "slug": "ashes-and-honey",
+      "title": "Ashes and Honey",
+      "kicker": "A Forbidden Love in Halfway, Kentucky",
+      "collection": "romance",
+      "published": "May 25, 2025",
+      "pages": 356,
+      "asin": "B0F9VP6D7G",
+      "teaser": "Two feuding families, one county fair, and a love that proves the past doesn’t have to decide the future.",
+      "tags": [
+        "Small-Town Romance",
+        "Forbidden Love",
+        "Faith"
+      ],
+      "blurb": [
+        "In \"Ashes and Honey\" by JR Whitney, the small town of Halfway, Kentucky, is where a love inspired romantic story takes place. The Ashburns and the Aldens have been at odds for a long time, and this affects everyone in the town. Right in the middle of it all are Ezra Ashburn and Ginny Alden, who are stuck between their feuding families.",
+        "Ezra is a hardworking man who doesn't care much about what others think. He's strong and likes doing things his own way. Ginny is polite and follows her family's rules, but she secretly wants to be free, especially from her mom, Eleanor. Things get even more complicated when James McAllister, who her family likes, shows interest in her.",
+        "Ezra and Ginny meet at the yearly county fair during a charity auction. They both want the same saddle, which is special to Ginny, and this bidding war makes them realize they have a connection, despite their families' rivalry. As they grow closer, they worry about a new highway plan that could take away Ezra's land. Ginny starts to wonder if she should follow her family's wishes or choose a simpler life with Ezra.",
+        "They find an old journal that reveals secrets about their families, making them question the feud's beginning. The story takes a big turn when a fire breaks out at Ginny's beehives, bringing her and Ezra even closer. This tale is about a forbidden love in Halfway, about letting go of the past, finding love in surprising places, and choosing your own path. It shows that the past doesn't have to decide the future and that true love can create a new journey built on faith and commitment."
+      ]
+    },
+    {
+      "slug": "hidden-ridge",
+      "title": "Hidden Ridge",
+      "kicker": "Romantic Suspense in Cave Country",
+      "collection": "romance",
+      "published": "October 15, 2025",
+      "asin": "B0FWBLZ9DB",
+      "teaser": "A high-stakes romantic suspense set in America’s longest cave system.",
+      "tags": [
+        "Romantic Suspense",
+        "Second Chance",
+        "Kentucky"
+      ],
+      "blurb": [
+        "Savannah Cole is most at home where the light can’t reach, deep inside Mammoth Cave. As a guide and geological researcher, she’s mapped its treacherous veins for years, using limestone and silence to shield the old wound that never healed: her father, once a respected journalist, vanished while investigating corruption in their small Kentucky town. Since then, Savannah has trusted no one and spoken even less.",
+        "On a routine tour through a rarely used passage, she spots something that doesn’t belong in stone, a piece of surveillance equipment. Before she can examine it, a blast tears through the tunnel and the ceiling comes down. This isn’t a natural collapse. Someone set a charge…and meant to bury the truth with her. Savannah claws her way to the surface and straight into Graham Lancaster, former best friend, now a sheriff’s deputy and heir to the town’s most powerful family. He’s the last person she wants help from and the only one who believes the fear she can’t hide.",
+        "Refusing to run, Savannah cracks open her father’s old files, cryptic notes, clipped articles, half-finished reports about land fraud, missing people, and rumors of secret tunnels beneath town. The dots connect to one name: Graham’s estranged brother, a ruthless developer whose projects touch every permit, donation, and closed-door meeting in the county. Graham moves Savannah into protective custody. Safety lasts hours. A sniper’s shot shatters his window; a “safe” hunting cabin turns into a midnight ambush; they flee through the backwoods, wading a freezing creek while dogs and men with night vision sweep the trees. Injured, exhausted, and out of options, they realize the cave system that once hid Savannah may be their only way to survive.",
+        "Hidden Ridge is a high-stakes romantic suspense set in America’s longest cave system, where every echo could be a footstep and every shadow a threat. Expect a precision blast that starts it all, a second-chance love pushed to its breaking point, and a conspiracy rooted so deep it thinks it can’t be unearthed. Savannah Cole intends to prove otherwise."
+      ]
+    },
+    {
+      "slug": "heir-to-the-fried-chicken-fortune",
+      "title": "Heir to the Fried Chicken Fortune",
+      "kicker": "A Full-Blown Southern Spectacle",
+      "collection": "southern",
+      "published": "June 3, 2025",
+      "pages": 103,
+      "asin": "B0FBS7WMNG",
+      "teaser": "Family secrets, generational drama, and a love story with enough heat to melt your fake lashes.",
+      "tags": [
+        "Southern Rom-Com",
+        "Family Feud"
+      ],
+      "blurb": [
+        "Ooh honey, say less and bless more—here comes the full gospel-glazed, gravy-thick, gossip-soaked book description that’ll have you fanning yourselves with a church bulletin and preordering with one hand while eatin’ a deviled egg with the other!",
+        "Bless your heart and buckle your biscuits—this book’s hotter than a jalapeño in July and messier than the youth pastor’s divorce!",
+        "In the fine town of Tupelo County—where secrets are deep-fried and grudges are passed down like Pyrex—Celeste Fowler is the crown jewel of the local fried chicken dynasty. She’s poised, polished, and born to run the family empire... until Jesse Ray Harper struts back into her life, slingin’ sass, chicken, and the kind of charm that’ll make a woman forget her Baptist upbringing.",
+        "The Fowlers and Harpers have been feudin’ longer than Bernadine’s wig has been on crooked. Recipes were stolen. Pageants were sabotaged. Prayer groups turned into prayer circles. But when Celeste and Jesse are forced to share a stage, a kitchen, and more than one scandal at the Sweet Tea Redemption Potluck, the sparks fly harder than a Fourth of July firecracker in a meth lab.",
+        "There’s casserole confrontations, cornhole combat, one tragic boiled okra incident, and a duet so steamy it nearly gets Sister Luanne banned from the choir (again).",
+        "If you like your romance sweet, your insults sharp, and your plot stickier than a pecan pie in August—darlin’, this book was baked just for you.",
+        "Family secrets? Check.",
+        "Generational drama? Double check.",
+        "A love story with enough heat to melt your fake lashes? Bless it, triple check.",
+        "This ain’t just a rom-com—it’s a full-blown Southern spectacle. So pull up a lawn chair, grab your gravy boat, and prepare to laugh, swoon, and possibly repent. Because when the chickens come home to roost in Tupelo County, they bring drama, desire, and a whole mess of deviled eggs."
+      ]
+    },
+    {
+      "slug": "she-set-the-trailer-on-fire-after-bible-study",
+      "title": "She Set the Trailer on Fire After Bible Study",
+      "kicker": "A Southern Faith Comedy",
+      "collection": "southern",
+      "series": "The Love and Lies at Lot Nine",
+      "published": "June 3, 2025",
+      "pages": 107,
+      "asin": "B0FBWQB9G9",
+      "teaser": "Faith, fire, forgiveness—and fried chicken. This ain’t your grandma’s Christian fiction.",
+      "tags": [
+        "Southern Comedy",
+        "Faith",
+        "Small-Town Romance"
+      ],
+      "blurb": [
+        "## A Southern faith comedy novel by JR Whitney",
+        "In Walnut Creek, Kentucky, everybody knows your business—especially when it involves Bible study, betrayal, and one suspiciously “accidental” house fire.",
+        "Jolene Grace Monroe is a red-headed firecracker with a scorched past, a heart full of scripture, and zero tolerance for nonsense—especially from Randy Dean McCallister, her ex-boyfriend turned born-again backslider. When she finds him quoting Corinthians in public and sneaking around with Sister Cheryl from the Praise Team, let’s just say... things heat up. Literally.",
+        "After the trailer goes up in flames, Jolene’s stuck rebuilding her life from the ashes—with help from the most unlikely of allies: Sheriff Harlan Tate, her high school sweetheart and now the quiet, rugged, single father of twin girls. As gossip swirls and casseroles fly, Jolene finds herself leading a recovery group for hymn-singing heartbreak survivors, navigating porch-swing flirtations, and learning that sometimes the Lord works through banana pudding and gasoline.",
+        "Faith, fire, forgiveness—and fried chicken. This ain’t your grandma’s Christian fiction.",
+        "## Perfect For Readers Who Love",
+        "- Clean but sassy Southern comedy",
+        "- Strong female leads with a Bible in one hand and a frying pan in the other",
+        "- Small-town romance with a sweet, slow-burn sheriff",
+        "- Found family, front porch therapy, and divine drama",
+        "- Biblical parallels with heart and humor",
+        "- Fans of Fannie Flagg, Jenny B. Jones, and Quan Millz—but baptized"
+      ]
+    },
+    {
+      "slug": "he-aint-got-a-job",
+      "title": "He Ain’t Got a Job, But He Got Four Baby Mamas and a Pitbull",
+      "kicker": "A Southern-Fried Redemption Story",
+      "collection": "southern",
+      "series": "The Love and Lies at Lot Nine",
+      "published": "June 7, 2025",
+      "pages": 108,
+      "asin": "B0FCD9K6KX",
+      "teaser": "Part redemption story, part roast, and all heart.",
+      "tags": [
+        "Southern Comedy",
+        "Faith",
+        "Redemption"
+      ],
+      "blurb": [
+        "He’s broke, blessed, and barely holding it together—but with four baby mamas, a pitbull named Deacon, and a lawnmower derby to win, Tucker Ray Johnson might just stumble into redemption… one casserole and bad decision at a time.",
+        "Set in the hilariously holy heart of Walnut Creek, Kentucky, this southern-fried comedy follows the chaotic, lovable misadventures of Tucker Ray Johnson—a charming, jobless underdog trying to wrangle his messy life into something halfway respectable. Armed with nothing but stubborn hope, secondhand jeans, and the occasional gas-station corndog, Tucker’s surrounded by four unforgettable baby mamas (each with their own sass and standards), a viral pitbull named Deacon, and a best friend named Wesley who believes karaoke at the local Executive Inn is a ministry.",
+        "Each chapter is a sermon of sorts—packed with church gossip, Facebook feuds, line-dancing evangelism, and Dollar General parking lot theology—not polished, not perfect, but honest and happening wherever life happens: the porch, the potluck, or yes, the parking lot 💛.",
+        "Through lawnmower derbies, surprise baptisms, church potlucks, and awkward altar calls, Tucker begins to reckon with fatherhood, faith, and what it means to actually show up—for his kids, his community, and maybe even a woman who won’t take his nonsense.",
+        "Rooted in Scripture-inspired chapter titles and fueled by sharp Southern wit, He Ain’t Got a Job is part redemption story, part roast, and all heart. It’s about finding grace in the grocery aisle, forgiveness at a gospel sing-off, and second chances served with sweet tea and side-eye.",
+        "## Perfect for fans of",
+        "- Tyler Perry meets Raising Hope",
+        "- Faith-based comedy with zero preachiness",
+        "- Small-town characters with big personalities",
+        "- Messy men trying to grow up—and get right"
+      ]
+    },
+    {
+      "slug": "she-got-pregnant-at-the-executive-inn",
+      "title": "She Got Pregnant at the Executive Inn",
+      "kicker": "…Ain’t Sure by Who",
+      "collection": "southern",
+      "series": "The Love and Lies at Lot Nine",
+      "status": "coming-soon",
+      "teaser": "The next scandal from Lot Nine is on its way.",
+      "tags": [
+        "Southern Comedy"
+      ],
+      "blurb": [],
+      "group": "lot-nine"
+    },
+    {
+      "slug": "hackathon-tales",
+      "title": "Hackathon Tales",
+      "kicker": "A Modern Twist on the Canterbury Tales",
+      "collection": "fiction",
+      "published": "December 8, 2024",
+      "asin": "B0DPVLQRKR",
+      "teaser": "Chaucer’s storytelling spirit, rebooted for our tech-obsessed world.",
+      "tags": [
+        "Short Stories",
+        "Satire"
+      ],
+      "blurb": [
+        "Welcome to the 'Hackathon Tales' - a collection of whimsical stories that bring Chaucer's storytelling spirit into the 21st century.",
+        "Follow our diverse cast of tech-savvy pilgrims as they embark on a journey through the digital landscape, each sharing a tale that's as entertaining as it is enlightening. From the Food Truck Owner finding bliss in less to the Intern’s Start-up Scars, these stories paint a vivid picture of our tech-obsessed world.",
+        "You'll meet the Coder, the Influencer, the Crypto Bro, and many more colorful characters, each spinning yarns that are equal parts hilarious and thought-provoking. Whether it's the cautionary tale of a Dating Coach or the heartwarming story of an elderly man discovering the power of social media, every narrative carries a nugget of wisdom for our digital age.",
+        "Expect laugh-out-loud moments, surprising plot twists, and clever satire that'll make you see your smartphone in a whole new light. This modern-day Canterbury Tales isn't just a fun read - it's a mirror to our tech-driven society, reflecting both its absurdities and its potential for connection and growth."
+      ]
+    },
+    {
+      "slug": "the-weight-of-saving-lives",
+      "title": "The Weight of Saving Lives",
+      "kicker": "A Medical Drama",
+      "collection": "fiction",
+      "status": "coming-soon",
+      "cover": null,
+      "teaser": "A faith-tinged medical drama about the unseen cost of being the one who shows up.",
+      "tags": [
+        "Medical Drama",
+        "Faith"
+      ],
+      "blurb": [
+        "## An emotionally raw, faith-tinged medical drama about the unseen cost of being the one who shows up.",
+        "Will Parker always wanted to be the guy who made a difference—the one who ran into chaos with a steady hand and a clear heart. As a rookie EMT, he found purpose in the adrenaline, the saves, and the sacred weight of a life in his hands. But years later, that fire has cooled into numbness, and the man who once felt everything now feels… nothing.",
+        "At home, his wife Lena—a kindergarten teacher with a quiet strength and fierce love—still believes in the man beneath the uniform. But after a devastating miscarriage and too many nights waiting by the window, she wonders how much longer love can survive unspoken grief.",
+        "Told through a dual timeline weaving together the thrill of early passion and the heartbreak of present-day disconnection, The Weight of Saving Lives is a poignant, fictional exploration of PTSD through the lens of frontline service. It captures the emotional toll of a job that demands everything, and the silent wreckage it leaves behind.",
+        "As Will battles trauma, guilt, and a deep spiritual silence, it will take a rookie partner, a dying child, and the risk of losing Lena entirely for him to face what he's become—and who he still might be.",
+        "Perfect for fans of Nicholas Sparks, Kristin Hannah, and Charles Martin, this debut novel speaks to anyone who has ever carried more than they could say out loud—and dared to hope that healing was still possible."
+      ],
+      "group": "standalone"
+    },
+    {
+      "slug": "talking-to-the-tumor",
+      "title": "Talking to the Tumor",
+      "kicker": "How I Used AI to Fight Cancer",
+      "collection": "memoir",
+      "published": "April 2026",
+      "asin": "B0GX3518B8",
+      "teaser": "A father determined to keep fighting. A daughter determined to keep searching.",
+      "tags": [
+        "Memoir",
+        "Faith",
+        "Caregiving"
+      ],
+      "blurb": [
+        "When her father was given a terminal lung cancer diagnosis, JR Whitney refused to stop looking for answers. Talking to the Tumor is the story of a father determined to keep fighting and a daughter determined to keep searching.",
+        "Part family story, part field guide for anyone sitting in a waiting room with more questions than answers, this memoir follows one daughter’s journey through faith, caregiving, personalized medicine, and the use of AI as a tool for advocacy."
+      ]
+    },
+    {
+      "slug": "mosaic-memoir",
+      "title": "Mosaic Memoir",
+      "kicker": "A Spiritual Warfare Devotional for Women",
+      "collection": "memoir",
+      "published": "January 11, 2026",
+      "asin": "B0GXCCF6Y8",
+      "teaser": "Part memoir, part devotional—for women putting the pieces back together.",
+      "tags": [
+        "Memoir",
+        "Devotional",
+        "Faith"
+      ],
+      "blurb": [
+        "Part memoir and part devotional, Mosaic Memoir is written for women recovering from emotionally difficult relationships—an honest, faith-filled companion for picking up the broken pieces and making something beautiful out of them."
+      ]
+    },
+    {
+      "slug": "river-valley",
+      "title": "River Valley",
+      "kicker": "Geographical Patterns of Ancient DNA Tracing to Modern Whitney Populations in the USA",
+      "collection": "heritage",
+      "published": "July 26, 2025",
+      "pages": 350,
+      "asin": "B0FK5W34KX",
+      "teaser": "4,500 years of genetic heritage, from Bronze Age Italy to modern Kentucky.",
+      "tags": [
+        "Genetic Genealogy",
+        "History"
+      ],
+      "blurb": [
+        "## The Etruscan Journey: 4,500 Years of Genetic Heritage from Bronze Age Italy to Modern Kentucky",
+        "What if your DNA could tell the story of an epic 4,500-year journey across continents?",
+        "This groundbreaking work of genetic genealogy traces the remarkable migration of the R-FGC39749 Y-DNA lineage from Bronze Age Tuscany to modern Kentucky. Using cutting-edge genetic analysis, archaeological evidence, and historical documentation, this book reconstructs an extraordinary tale of human adaptation and survival.",
+        "Follow this ancient Etruscan bloodline as it:",
+        "- Masters the river valleys of Bronze Age Italy (2500 BCE)",
+        "- Migrates through the Rhine Valley during Celtic expansion (300 BCE)",
+        "- Establishes communities in Anglo-Saxon Kent (500 CE)",
+        "- Thrives in the Welsh borderlands as Marcher administrators (1000 CE)",
+        "- Crosses the Atlantic to colonial America (1700s)",
+        "- Settles in Revolutionary War Kentucky with documented land grants (1790s)",
+        "Featuring confirmed 2024 Y-DNA testing that connects modern descendants to John Whitney's proven Kentucky land patents, this book demonstrates how genetic genealogy can unlock hidden histories and reveal the remarkable journeys our ancestors made across millennia.",
+        "Perfect for readers interested in genealogy, ancient history, migration patterns, and the intersection of genetics and geography."
+      ]
+    },
+    {
+      "slug": "genesis-to-genetics",
+      "title": "Genesis to Genetics",
+      "kicker": "The Plantagenet Kingdom",
+      "collection": "heritage",
+      "published": "August 2025",
+      "asin": "B0FLK2NXWJ",
+      "teaser": "A research journey into 4,000 years of documented family history.",
+      "tags": [
+        "Genetic Genealogy",
+        "History"
+      ],
+      "blurb": [
+        "## A Research Journey into 4,000 Years of Documented Family History",
+        "What began as a personal quest to understand family origins, and Jewish DNA markers, became an extraordinary journey through Jewish history and diaspora, connecting ancient DNA evidence with historical documentation across four millennia. This educational research chronicles how modern genetic science can illuminate and validate historical records, offering a new perspective on how we trace our past.",
+        "Through twelve detailed chapters, this work documents a continuous family lineage from Bronze Age Italy (Terramare culture, 2500 BCE) through Roman Britain, medieval England, and into the modern era. The research integrates ancient DNA analysis with archaeological evidence, Etruscan inscriptions, Roman military records, medieval court documents, and contemporary historical accounts to build a comprehensive picture of one family's remarkable journey through history.",
+        "Key discoveries include evidence of Europe's earliest documented Jewish settlement in Northern Italy, connections between ancient Jewish customs and Roman religious practices, and documentation of family continuity through major historical transitions including the Roman Empire, medieval England, and beyond. The work demonstrates how ancient DNA serves as a powerful tool for historical verification, capable of validating elements found in ancient texts and historical records.",
+        "Written from an educator's perspective, this book shows how interdisciplinary research—combining genetics, archaeology, and historical documentation—can unlock new understanding of our past. Whether you're interested in genealogical research methods, ancient history, or the intersection of science and historical study, this work provides practical insights into how modern tools can illuminate ancient stories.",
+        "This is not a work of speculation, but a documentation of what emerged from systematic research using available evidence and modern genetic analysis. It offers researchers and history enthusiasts a template for conducting similar investigations into their own family histories.",
+        "Perfect for readers interested in genealogical research, ancient history, genetic genealogy, Jewish migration paths through the YDNA lens, and interdisciplinary historical methodology."
+      ]
+    }
+  ]
+}

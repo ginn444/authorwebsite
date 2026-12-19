@@ -8,7 +8,7 @@ It is a plain static site (HTML, CSS and images), so GitHub Pages can serve it a
 
 1. On GitHub, open this repository and go to **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
-3. Pick the branch that holds these files, choose the **/ (root)** folder, and press **Save**.
+3. Pick the **main** branch, choose the **/ (root)** folder, and press **Save**.
 4. After a minute or two the site is live at `https://ginn444.github.io/authorwebsite/`.
 
 ## How the site is put together

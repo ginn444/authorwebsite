@@ -71,6 +71,16 @@
     ],
     "upcomingGroups": [
       {
+        "id": "halfway",
+        "title": "The Halfway Series",
+        "script": "Small-town Kentucky",
+        "intro": "Sweet, kisses-only small-town romances set in Halfway and Nobob, Kentucky. Each book stands alone.",
+        "outNow": {
+          "book": "ashes-and-honey",
+          "label": "Book One, Ashes and Honey, is out now"
+        }
+      },
+      {
         "id": "kingdoms",
         "title": "The Kingdoms of His Creation",
         "script": "Once upon a time",
@@ -123,6 +133,12 @@
         "title": "Trammel Creek",
         "script": "Faith, family & love",
         "intro": "Clean, faith-filled Amish and Plain romances from Allen County, Kentucky."
+      },
+      {
+        "id": "heritage",
+        "title": "Family History & Genetics",
+        "script": "Deep roots",
+        "intro": "Research that follows the Whitney line across thousands of years."
       }
     ]
   },
@@ -206,6 +222,8 @@
       "title": "Ashes and Honey",
       "kicker": "A Forbidden Love in Halfway, Kentucky",
       "collection": "romance",
+      "series": "The Halfway Series",
+      "seriesNumber": 1,
       "published": "May 25, 2025",
       "pages": 356,
       "asin": "B0F9VXV6ZN",
@@ -221,6 +239,55 @@
         "Ezra and Ginny meet at the yearly county fair during a charity auction. They both want the same saddle, which is special to Ginny, and this bidding war makes them realize they have a connection, despite their families' rivalry. As they grow closer, they worry about a new highway plan that could take away Ezra's land. Ginny starts to wonder if she should follow her family's wishes or choose a simpler life with Ezra.",
         "They find an old journal that reveals secrets about their families, making them question the feud's beginning. The story takes a big turn when a fire breaks out at Ginny's beehives, bringing her and Ezra even closer. This tale is about a forbidden love in Halfway, about letting go of the past, finding love in surprising places, and choosing your own path. It shows that the past doesn't have to decide the future and that true love can create a new journey built on faith and commitment."
       ]
+    },
+    {
+      "slug": "levis-and-pearls",
+      "title": "Levi’s & Pearls",
+      "kicker": "A Nobob, Kentucky Romance",
+      "collection": "romance",
+      "series": "The Halfway Series",
+      "seriesNumber": 2,
+      "teaser": "He stopped for ten minutes. She charged him a toll to leave.",
+      "tags": [
+        "Small-Town Romance",
+        "Romantic Comedy",
+        "Clean & Wholesome"
+      ],
+      "blurb": [
+        "## There’s a toll for leaving Nobob. Levi Ashburn never did catch the rate.",
+        "Pearl Hadley sews her own dresses, laughs too loud and has an opinion on everything. She runs PEARL’S behind a pink door on the only street in Nobob, Kentucky, and she has been told all her life that she is a lot. So when a farm boy in a truck walks into her shop with his hat in his hand, she does the sensible thing. She makes him sign the guest book. Then she falls off a ladder on purpose.",
+        "Levi has seen thirty-one states in seven months and is one half hour from his momma’s porch light. He only stopped as a favor. He can spot a fake limp from across a room, and this one keeps changing feet.",
+        "He ought to go home. Instead he drives her to the market. He fixes a battery that was never broken. He works her sidewalk sale under a sign she swears she didn’t read, hangs her shelves, hauls her denim and lets the whole town take notes from the bench outside the hardware store.",
+        "Pearl is sure a man like Levi is only passing through. Levi is sure he’s been told so. One of them is going to have to say the plain thing first, and Nobob has money on who.",
+        "A sweet, funny, kisses-only romance about a loud woman, a charming man and a town that can’t mind its own business."
+      ],
+      "status": "coming-soon",
+      "group": "halfway"
+    },
+    {
+      "slug": "shadows-and-silk",
+      "title": "Shadows and Silk",
+      "kicker": "A Nobob, Kentucky Romance",
+      "collection": "romance",
+      "series": "The Halfway Series",
+      "seriesNumber": 3,
+      "teaser": "She tied him to a chair to prove he was a monster. He kept ruining her case.",
+      "tags": [
+        "Small-Town Romance",
+        "Forced Proximity",
+        "Clean & Wholesome"
+      ],
+      "blurb": [
+        "Pernie Hadley keeps the books for her twin sister’s dress shop in Nobob, Kentucky, from behind a curtain. She came home four years ago with one suitcase, and she doesn’t do people. Not anymore.",
+        "So when a stranger with a banker’s haircut sits at the Skillet’s front table eight days running and stares at the pink door across the street, Pernie does the arithmetic. Then she does something about it.",
+        "James McAllister wakes up in a farmhouse at the end of a gravel lane, tied to an oak chair with wedding silk. He has never been told no in his life. He has also never been fed beans off a spoon by a woman who checks every answer he gives against the newspaper. He swears he came to Nobob to apologize to somebody. He has a list. She has a ledger.",
+        "Morning and night, she asks. He answers. Out front, her sister is falling for a farm boy and telephoning for advice, with no idea what that thud in the background was. And somewhere between the first question and the seventeenth day, the bookkeeper who had the whole human race totaled starts finding entries she can’t explain.",
+        "She can keep him in the chair. She can’t make him come back to it.",
+        "Shadows and Silk runs alongside Levi’s & Pearls. If you ever wondered what Pernie was up to back there, pull up a chair.",
+        "Closed door: kisses only."
+      ],
+      "status": "coming-soon",
+      "group": "halfway"
     },
     {
       "slug": "hidden-ridge",
@@ -758,6 +825,28 @@
         "This is not a work of speculation, but a documentation of what emerged from systematic research using available evidence and modern genetic analysis. It offers researchers and history enthusiasts a template for conducting similar investigations into their own family histories.",
         "Perfect for readers interested in genealogical research, ancient history, genetic genealogy, Jewish migration paths through the YDNA lens, and interdisciplinary historical methodology."
       ]
+    },
+    {
+      "slug": "roman-roads",
+      "title": "Roman Roads",
+      "kicker": "Following Ancient Whitney Y-DNA Through Roman Roads",
+      "collection": "heritage",
+      "teaser": "One family’s road, from the Bell Beaker settlements of the Tuscan Apennines in 2500 BCE to a trucking route in Kentucky in the twentieth century.",
+      "tags": [
+        "Genetic Genealogy",
+        "History"
+      ],
+      "blurb": [
+        "## From the Preface",
+        "This book is about the roads the trade moved on. Its argument is that before there were merchants there were roads, and before there were roads there were the valleys, fords, and passes that told people where a road could go.",
+        "If roads make places, then the history of a place is the history of its roads, and the history of a people is the history of the roads they walked. That is the sense in which this book follows a family along a route.",
+        "A surname tells you where a family came from. A haplogroup tells you where a lineage came from, on a scale of millennia, and because the men who carried it walked roads, it tells you which roads.",
+        "This book follows one haplogroup, R1b-U152, because it is the author’s, and because its distribution is a map of the corridors the book describes.",
+        "Chapters 2 through 9 follow one corridor after another, from the Bell Beaker settlements of the Tuscan Apennines in 2500 BCE to a trucking route in Kentucky in the twentieth century. Chapter 10 gathers the genetic evidence, states the patterns, and draws the conclusions.",
+        "The author is a geography teacher and a member of the family whose road the book follows."
+      ],
+      "status": "coming-soon",
+      "group": "heritage"
     },
     {
       "slug": "the-selkies-promise",
